@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="../colabora/assets/icona.svg" type="image/svg+xml">
+<title>ÓOL · Privacy</title>
+<meta name="description" content="Informativa sulla privacy dell'app ÓOL · ÓOL app privacy policy · Política de privacidad de la app ÓOL.">
+<style>
+/* Un documento da leggere: una colonna stretta, sezioni con un'etichetta, i dati del responsabile in evidenza.
+   Palette "Notte tropicale" del sito di ÓOL, un solo tema scuro voluto. Nessun carattere esterno:
+   una pagina sulla privacy non manda l'indirizzo IP di chi la legge a un servizio di font. */
+:root{
+  color-scheme:dark;
+  --bg:#16353F; --bg-2:#112C35; --card:#0F2A33;
+  --gold:#E8B24D; --cream:#F5EFE2; --text:#E6E1D6; --muted:#9FB6B2; --line:rgba(232,178,77,.18);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px));
+  background:linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%);background-color:var(--bg)}
+.wrap{max-width:680px;margin:0 auto;padding-block:40px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:44px}
+.brand{font-family:var(--serif);font-size:24px;color:var(--cream)}
+.langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.langs button{font:600 13px/1 var(--sans);letter-spacing:.1em;border:0;background:none;color:var(--muted);padding:10px 13px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:rgba(232,178,77,.16);color:var(--gold)}
+.langs button:focus-visible,.copy:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,6vw,46px);line-height:1.1;color:var(--cream);margin:12px 0 0;text-wrap:balance}
+.lede{margin:16px 0 0;color:var(--muted)}
+.who{margin:32px 0 8px;padding:22px 24px;border-radius:18px;background:var(--card);border:1px solid var(--line);display:grid;gap:6px}
+.who b{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--cream)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
+.mail span{font-weight:600;color:var(--cream);user-select:all}
+.copy{font:600 13px/1 var(--sans);border:1px solid var(--line);background:none;color:var(--gold);padding:8px 12px;border-radius:999px;cursor:pointer}
+section{padding-top:26px;margin-top:26px;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--cream);margin:0 0 8px}
+p{margin:0 0 10px}
+ul{margin:0 0 10px;padding-left:20px}
+li{margin-bottom:4px}
+.date{margin-top:36px;font-size:14px;color:var(--muted)}
+.note{margin-top:8px;font-size:14px;color:var(--muted)}
+h3{font-family:var(--serif);font-weight:400;font-size:19px;color:var(--cream);margin:18px 0 6px}
+a{color:var(--gold)}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="brand">ÓOL</span>
+    <div class="langs" role="group" aria-label="Lingua / Language / Idioma">
+      <button data-lang="it">IT</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+  </header>
+
+  <article lang="it" data-lang-block="it" hidden>
+    <p class="eyebrow">ÓOL — Torna al tuo respiro</p>
+    <h1>Informativa sulla privacy</h1>
+    <p class="lede">Quali dati usa ÓOL, perché, e come puoi controllarli. In breve: niente account, niente pubblicità, solo statistiche anonime che puoi spegnere.</p>
+    <div class="who">
+      <span>Chi è responsabile dei tuoi dati</span>
+      <b>David Grimaldi</b>
+      <span>Av. Tulum 72, Tulum Centro, C.P. 77780, Tulum, Quintana Roo, Messico</span>
+      <div class="mail"><span>ool.tulum@gmail.com</span><button class="copy" type="button" data-copy="ool.tulum@gmail.com" data-done="Copiata">Copia email</button></div>
+    </div>
+
+<section><h2>Non serve un account</h2>
+<p>ÓOL non chiede registrazione, email o password. Le preferenze, i progressi, i sigilli e le frasi che scrivi restano salvati solo sul tuo telefono, non su un nostro server.</p></section>
+<section><h2>Statistiche d'uso anonime</h2>
+<p>L'interruttore "Aiutaci a capire cosa ti piace", in Impostazioni, è acceso di serie. Finché è acceso, l'app manda eventi anonimi come questi:</p>
+<ul><li>l'app è stata aperta (al massimo una volta al giorno);</li>
+<li>una sessione è iniziata o finita, con il respiro, la durata e il suono scelti;</li>
+<li>una guida si è sbloccata, oppure è stata lasciata una mancia (quale delle tre);</li>
+<li>la lingua dell'app e il giorno.</li></ul>
+<p>Gli eventi non contengono il tuo nome, la tua email né un identificativo tuo: tutti i telefoni usano lo stesso identificativo anonimo, quindi non possiamo sapere quali eventi vengono da te. Li elabora <a href="https://posthog.com/privacy" rel="noopener">PostHog</a>, un servizio di analisi con server negli Stati Uniti. Come ogni servizio internet, PostHog riceve l'indirizzo di rete del telefono quando arriva un evento: noi non lo usiamo per identificarti. Ci servono solo per capire quali respiri e quali guide funzionano meglio. Puoi spegnere l'interruttore in qualsiasi momento: da lì in poi non parte più niente.</p></section>
+<section><h2>Mance</h2>
+<p>Le mance si pagano con l'account Apple, nel foglio di pagamento di Apple. Noi non vediamo la tua carta né i tuoi dati di pagamento: Apple ci dà solo i totali delle vendite. Per rimborsi e problemi di pagamento vale <a href="https://www.apple.com/legal/privacy/" rel="noopener">la privacy di Apple</a>.</p></section>
+<section><h2>Notifiche</h2>
+<p>Se attivi le notifiche, vengono programmate sul telefono stesso. Nessun server nostro sa quando le ricevi.</p></section>
+<section><h2>Link ad altri siti</h2>
+<p>Nella sezione "Per il tuo cammino" ci sono link a prodotti su Amazon México. Quando apri un link esci da ÓOL, e da lì vale l'informativa di Amazon.</p></section>
+<section><h2>Cosa non facciamo</h2>
+<p>Non vendiamo dati a nessuno. Non c'è pubblicità e non c'è tracciamento pubblicitario. Non costruiamo un profilo di te.</p></section>
+<section><h2>I tuoi diritti</h2>
+<p>Puoi scriverci in qualsiasi momento a ool.tulum@gmail.com per domande, o per esercitare i diritti di accesso, rettifica, cancellazione e opposizione (diritti ARCO, secondo la legge messicana). Le statistiche sono anonime fin dall'inizio, quindi non possiamo trovare quelle che vengono dal tuo telefono: spegnere l'interruttore è il modo per fermarle.</p></section>
+<section><h2>Minori</h2>
+<p>ÓOL non è pensata per bambini sotto i 13 anni e non raccoglie dati che li identifichino.</p></section>
+<section><h2>Cambiamenti</h2>
+<p>Se cambia il modo in cui trattiamo i dati, aggiorniamo questa pagina e la data qui sotto.</p></section>
+    <p class="date">Ultimo aggiornamento: 9 novembre 2026.</p>
+  </article>
+  <article lang="en" data-lang-block="en" hidden>
+    <p class="eyebrow">ÓOL — Back to Your Breath</p>
+    <h1>Privacy Policy</h1>
+    <p class="lede">What data ÓOL uses, why, and how you can control it. In short: no account, no ads, only anonymous statistics you can turn off.</p>
+    <div class="who">
+      <span>Who is responsible for your data</span>
+      <b>David Grimaldi</b>
+      <span>Av. Tulum 72, Tulum Centro, C.P. 77780, Tulum, Quintana Roo, Mexico</span>
+      <div class="mail"><span>ool.tulum@gmail.com</span><button class="copy" type="button" data-copy="ool.tulum@gmail.com" data-done="Copied">Copy email</button></div>
+    </div>
+
+<section><h2>No account needed</h2>
+<p>ÓOL doesn't ask for sign-up, email or a password. Your preferences, progress, seals and the phrases you write are saved only on your phone, not on a server of ours.</p></section>
+<section><h2>Anonymous usage statistics</h2>
+<p>The "Help us understand what you like" switch, in Settings, is on by default. While it's on, the app sends anonymous events like these:</p>
+<ul><li>the app was opened (at most once a day);</li>
+<li>a session started or finished, with the breath, duration and sound chosen;</li>
+<li>a guide was unlocked, or a tip was left (which of the three);</li>
+<li>the app language and the day.</li></ul>
+<p>The events don't contain your name, your email or an identifier of yours: every phone uses the same anonymous identifier, so we can't tell which events come from you. They are processed by <a href="https://posthog.com/privacy" rel="noopener">PostHog</a>, an analytics service with servers in the United States. Like any internet service, PostHog receives the phone's network address when an event arrives: we don't use it to identify you. We use the events only to understand which breaths and guides work best. You can turn the switch off at any time: from then on nothing is sent.</p></section>
+<section><h2>Tips</h2>
+<p>Tips are paid with your Apple account, in Apple's payment sheet. We never see your card or payment details: Apple only gives us sales totals. For refunds and payment issues, <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's privacy policy</a> applies.</p></section>
+<section><h2>Notifications</h2>
+<p>If you turn on notifications, they are scheduled on the phone itself. No server of ours knows when you receive them.</p></section>
+<section><h2>Links to other sites</h2>
+<p>The "For your path" section has links to products on Amazon México. When you open a link you leave ÓOL, and Amazon's privacy policy applies from there.</p></section>
+<section><h2>What we don't do</h2>
+<p>We don't sell data to anyone. There are no ads and no ad tracking. We don't build a profile of you.</p></section>
+<section><h2>Your rights</h2>
+<p>You can write to us at any time at ool.tulum@gmail.com with questions, or to exercise your rights of access, rectification, cancellation and opposition (ARCO rights under Mexican law). Statistics are anonymous from the start, so we can't find the ones that come from your phone: turning the switch off is the way to stop them.</p></section>
+<section><h2>Children</h2>
+<p>ÓOL isn't meant for children under 13 and doesn't collect data that identifies them.</p></section>
+<section><h2>Changes</h2>
+<p>If the way we handle data changes, we update this page and the date below.</p></section>
+    <p class="date">Last updated: November 9, 2026.</p>
+  </article>
+  <article lang="es" data-lang-block="es" hidden>
+    <p class="eyebrow">ÓOL — Back to Your Breath</p>
+    <h1>Política de privacidad</h1>
+    <p class="lede">Qué datos usa ÓOL, para qué, y cómo puedes controlarlos. En breve: sin cuenta, sin publicidad, solo estadísticas anónimas que puedes apagar.</p>
+    <div class="who">
+      <span>Quién es responsable de tus datos</span>
+      <b>David Grimaldi</b>
+      <span>Av. Tulum 72, Tulum Centro, C.P. 77780, Tulum, Quintana Roo, México</span>
+      <div class="mail"><span>ool.tulum@gmail.com</span><button class="copy" type="button" data-copy="ool.tulum@gmail.com" data-done="Copiado">Copiar correo</button></div>
+    </div>
+
+<section><h2>No hace falta una cuenta</h2>
+<p>ÓOL no pide registro, correo ni contraseña. Tus preferencias, tu progreso, tus sellos y las frases que escribes se guardan solo en tu celular, no en un servidor nuestro.</p></section>
+<section><h2>Estadísticas de uso anónimas</h2>
+<p>El interruptor "Ayúdanos a entender qué te gusta", en Ajustes, viene encendido. Mientras está encendido, la app envía eventos anónimos como estos:</p>
+<ul><li>se abrió la app (como mucho una vez al día);</li>
+<li>una sesión empezó o terminó, con la respiración, la duración y el sonido elegidos;</li>
+<li>se desbloqueó una guía, o se dejó una propina (cuál de las tres);</li>
+<li>el idioma de la app y el día.</li></ul>
+<p>Los eventos no contienen tu nombre, tu correo ni un identificador tuyo: todos los celulares usan el mismo identificador anónimo, así que no podemos saber qué eventos vienen de ti. Los procesa <a href="https://posthog.com/privacy" rel="noopener">PostHog</a>, un servicio de análisis con servidores en Estados Unidos. Como cualquier servicio de internet, PostHog recibe la dirección de red del celular cuando llega un evento: nosotros no la usamos para identificarte. Los usamos solo para entender qué respiraciones y qué guías funcionan mejor. Puedes apagar el interruptor cuando quieras: desde ese momento no se envía nada.</p></section>
+<section><h2>Propinas</h2>
+<p>Las propinas se pagan con tu cuenta de Apple, en la hoja de pago de Apple. Nunca vemos tu tarjeta ni tus datos de pago: Apple solo nos da los totales de ventas. Para reembolsos y problemas de pago aplica <a href="https://www.apple.com/legal/privacy/" rel="noopener">la política de privacidad de Apple</a>.</p></section>
+<section><h2>Notificaciones</h2>
+<p>Si activas las notificaciones, se programan en el propio celular. Ningún servidor nuestro sabe cuándo las recibes.</p></section>
+<section><h2>Enlaces a otros sitios</h2>
+<p>En la sección "Para tu camino" hay enlaces a productos de Amazon México. Al abrir un enlace sales de ÓOL, y desde ahí aplica la política de privacidad de Amazon.</p></section>
+<section><h2>Lo que no hacemos</h2>
+<p>No vendemos datos a nadie. No hay publicidad ni rastreo publicitario. No construimos un perfil tuyo.</p></section>
+<section><h2>Tus derechos</h2>
+<p>Puedes escribirnos cuando quieras a ool.tulum@gmail.com con dudas, o para ejercer tus derechos de acceso, rectificación, cancelación y oposición (derechos ARCO, según la ley mexicana). Las estadísticas son anónimas desde el inicio, así que no podemos encontrar las que vienen de tu celular: apagar el interruptor es la forma de detenerlas.</p></section>
+<section><h2>Menores</h2>
+<p>ÓOL no está pensada para menores de 13 años y no recoge datos que los identifiquen.</p></section>
+<section><h2>Cambios</h2>
+<p>Si cambia la forma en que tratamos los datos, actualizamos esta página y la fecha de abajo.</p></section>
+    <p class="date">Última actualización: 9 de noviembre de 2026.</p>
+  </article>
+</div>
+
+<script>
+/* lingua: #it, #en o #es nel link; altrimenti quella del telefono; se non è nessuna delle tre, inglese */
+function setLang(l){
+  document.documentElement.lang = l;
+  document.querySelectorAll("[data-lang-block]").forEach(a => { a.hidden = a.dataset.langBlock !== l; });
+  document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
+}
+document.querySelectorAll(".langs button").forEach(b => b.onclick = () => { setLang(b.dataset.lang); history.replaceState(null, "", "#" + b.dataset.lang); });
+const h = location.hash.slice(1), nav = (navigator.language || "en").slice(0, 2);
+setLang(["it","en","es"].includes(h) ? h : ["it","en","es"].includes(nav) ? nav : "en");
+/* copia l'indirizzo: se il browser non lo permette, lo seleziona */
+document.querySelectorAll(".copy").forEach(btn => btn.addEventListener("click", () => {
+  const label = btn.textContent;
+  const done = () => { btn.textContent = btn.dataset.done; setTimeout(() => { btn.textContent = label; }, 1600); };
+  const select = () => { const r = document.createRange(); r.selectNodeContents(btn.previousElementSibling); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+  try { navigator.clipboard.writeText(btn.dataset.copy).then(done, select); } catch (e) { select(); }
+}));
+</script>

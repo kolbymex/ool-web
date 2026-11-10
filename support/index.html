@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="../colabora/assets/icona.svg" type="image/svg+xml">
+<title>ÓOL · Support</title>
+<meta name="description" content="Supporto dell'app ÓOL · ÓOL app support · Soporte de la app ÓOL.">
+<style>
+/* Un documento da leggere: una colonna stretta, sezioni con un'etichetta, i dati del responsabile in evidenza.
+   Palette "Notte tropicale" del sito di ÓOL, un solo tema scuro voluto. Nessun carattere esterno:
+   una pagina sulla privacy non manda l'indirizzo IP di chi la legge a un servizio di font. */
+:root{
+  color-scheme:dark;
+  --bg:#16353F; --bg-2:#112C35; --card:#0F2A33;
+  --gold:#E8B24D; --cream:#F5EFE2; --text:#E6E1D6; --muted:#9FB6B2; --line:rgba(232,178,77,.18);
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  padding-left:max(20px, env(safe-area-inset-left, 0px));padding-right:max(20px, env(safe-area-inset-right, 0px));
+  background:linear-gradient(180deg,var(--bg) 0%,var(--bg-2) 100%);background-color:var(--bg)}
+.wrap{max-width:680px;margin:0 auto;padding-block:40px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:44px}
+.brand{font-family:var(--serif);font-size:24px;color:var(--cream)}
+.langs{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:3px}
+.langs button{font:600 13px/1 var(--sans);letter-spacing:.1em;border:0;background:none;color:var(--muted);padding:10px 13px;border-radius:999px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:rgba(232,178,77,.16);color:var(--gold)}
+.langs button:focus-visible,.copy:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.eyebrow{margin:0;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,6vw,46px);line-height:1.1;color:var(--cream);margin:12px 0 0;text-wrap:balance}
+.lede{margin:16px 0 0;color:var(--muted)}
+.who{margin:32px 0 8px;padding:22px 24px;border-radius:18px;background:var(--card);border:1px solid var(--line);display:grid;gap:6px}
+.who b{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--cream)}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:6px}
+.mail span{font-weight:600;color:var(--cream);user-select:all}
+.copy{font:600 13px/1 var(--sans);border:1px solid var(--line);background:none;color:var(--gold);padding:8px 12px;border-radius:999px;cursor:pointer}
+section{padding-top:26px;margin-top:26px;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:400;font-size:22px;color:var(--cream);margin:0 0 8px}
+p{margin:0 0 10px}
+ul{margin:0 0 10px;padding-left:20px}
+li{margin-bottom:4px}
+.date{margin-top:36px;font-size:14px;color:var(--muted)}
+.note{margin-top:8px;font-size:14px;color:var(--muted)}
+h3{font-family:var(--serif);font-weight:400;font-size:19px;color:var(--cream);margin:18px 0 6px}
+a{color:var(--gold)}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="brand">ÓOL</span>
+    <div class="langs" role="group" aria-label="Lingua / Language / Idioma">
+      <button data-lang="it">IT</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="es">ES</button>
+    </div>
+  </header>
+
+  <article lang="it" data-lang-block="it" hidden>
+    <p class="eyebrow">ÓOL — Torna al tuo respiro</p>
+    <h1>Supporto</h1>
+    <p class="lede">Hai un problema, un dubbio o un'idea? Scrivici: leggiamo tutto e rispondiamo di solito entro pochi giorni.</p>
+    <div class="who">
+      <span>Scrivici</span>
+      
+      
+      <div class="mail"><span>ool.tulum@gmail.com</span><button class="copy" type="button" data-copy="ool.tulum@gmail.com" data-done="Copiata">Copia email</button></div>
+    </div>
+
+<section><h2>Domande frequenti</h2>
+<h3>La mancia sblocca qualcosa?</h3>
+<p>No. La mancia è un grazie per chi fa ÓOL e non sblocca niente.</p>
+<h3>Ho lasciato una mancia per sbaglio. Come la recupero?</h3>
+<p>I pagamenti li gestisce Apple: chiedi il rimborso su <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>, con lo stesso account Apple.</p>
+<h3>Come si aprono le meditazioni del Camino Maya?</h3>
+<p>Si aprono una dopo l'altra, man mano che pratichi.</p>
+<h3>Non ricevo le notifiche.</h3>
+<p>Controlla che siano accese in Impostazioni di iPhone › Notifiche › ÓOL, e poi nelle Impostazioni di ÓOL.</p>
+<h3>Come spengo le statistiche anonime?</h3>
+<p>In ÓOL, apri Impostazioni e spegni "Aiutaci a capire cosa ti piace". Tutti i dettagli sono nell'<a href="../privacy/#it">informativa sulla privacy</a>.</p>
+<h3>Dove sono salvati i miei sigilli e le mie frasi?</h3>
+<p>Solo sul tuo telefono. Se cancelli l'app, possono andare persi.</p></section>
+    <p class="date">Ultimo aggiornamento: 9 novembre 2026.</p>
+  </article>
+  <article lang="en" data-lang-block="en" hidden>
+    <p class="eyebrow">ÓOL — Back to Your Breath</p>
+    <h1>Support</h1>
+    <p class="lede">Got a problem, a question or an idea? Write to us: we read everything and usually reply within a few days.</p>
+    <div class="who">
+      <span>Write to us</span>
+      
+      
+      <div class="mail"><span>ool.tulum@gmail.com</span><button class="copy" type="button" data-copy="ool.tulum@gmail.com" data-done="Copied">Copy email</button></div>
+    </div>
+
+<section><h2>Frequently asked questions</h2>
+<h3>Does a tip unlock anything?</h3>
+<p>No. A tip is a thank-you to the people who make ÓOL and unlocks nothing.</p>
+<h3>I left a tip by mistake. How do I get it back?</h3>
+<p>Payments are handled by Apple: ask for a refund at <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>, with the same Apple account.</p>
+<h3>How do the Camino Maya meditations open?</h3>
+<p>They open one after another as you practice.</p>
+<h3>I don't get notifications.</h3>
+<p>Check that they're on in iPhone Settings › Notifications › ÓOL, and then in ÓOL's Settings.</p>
+<h3>How do I turn off the anonymous statistics?</h3>
+<p>In ÓOL, open Settings and turn off "Help us understand what you like". All the details are in the <a href="../privacy/#en">privacy policy</a>.</p>
+<h3>Where are my seals and phrases saved?</h3>
+<p>Only on your phone. If you delete the app, they may be lost.</p></section>
+    <p class="date">Last updated: November 9, 2026.</p>
+  </article>
+  <article lang="es" data-lang-block="es" hidden>
+    <p class="eyebrow">ÓOL — Back to Your Breath</p>
+    <h1>Soporte</h1>
+    <p class="lede">¿Tienes un problema, una duda o una idea? Escríbenos: leemos todo y solemos responder en pocos días.</p>
+    <div class="who">
+      <span>Escríbenos</span>
+      
+      
+      <div class="mail"><span>ool.tulum@gmail.com</span><button class="copy" type="button" data-copy="ool.tulum@gmail.com" data-done="Copiado">Copiar correo</button></div>
+    </div>
+
+<section><h2>Preguntas frecuentes</h2>
+<h3>¿La propina desbloquea algo?</h3>
+<p>No. La propina es un gracias para quienes hacen ÓOL y no desbloquea nada.</p>
+<h3>Dejé una propina por error. ¿Cómo la recupero?</h3>
+<p>Los pagos los gestiona Apple: pide el reembolso en <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>, con la misma cuenta de Apple.</p>
+<h3>¿Cómo se abren las meditaciones del Camino Maya?</h3>
+<p>Se abren una tras otra mientras practicas.</p>
+<h3>No me llegan las notificaciones.</h3>
+<p>Revisa que estén activadas en Ajustes del iPhone › Notificaciones › ÓOL, y luego en los Ajustes de ÓOL.</p>
+<h3>¿Cómo apago las estadísticas anónimas?</h3>
+<p>En ÓOL, abre Ajustes y apaga "Ayúdanos a entender qué te gusta". Todos los detalles están en la <a href="../privacy/#es">política de privacidad</a>.</p>
+<h3>¿Dónde se guardan mis sellos y mis frases?</h3>
+<p>Solo en tu celular. Si borras la app, pueden perderse.</p></section>
+    <p class="date">Última actualización: 9 de noviembre de 2026.</p>
+  </article>
+</div>
+
+<script>
+/* lingua: #it, #en o #es nel link; altrimenti quella del telefono; se non è nessuna delle tre, inglese */
+function setLang(l){
+  document.documentElement.lang = l;
+  document.querySelectorAll("[data-lang-block]").forEach(a => { a.hidden = a.dataset.langBlock !== l; });
+  document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
+}
+document.querySelectorAll(".langs button").forEach(b => b.onclick = () => { setLang(b.dataset.lang); history.replaceState(null, "", "#" + b.dataset.lang); });
+const h = location.hash.slice(1), nav = (navigator.language || "en").slice(0, 2);
+setLang(["it","en","es"].includes(h) ? h : ["it","en","es"].includes(nav) ? nav : "en");
+/* copia l'indirizzo: se il browser non lo permette, lo seleziona */
+document.querySelectorAll(".copy").forEach(btn => btn.addEventListener("click", () => {
+  const label = btn.textContent;
+  const done = () => { btn.textContent = btn.dataset.done; setTimeout(() => { btn.textContent = label; }, 1600); };
+  const select = () => { const r = document.createRange(); r.selectNodeContents(btn.previousElementSibling); const s = getSelection(); s.removeAllRanges(); s.addRange(r); };
+  try { navigator.clipboard.writeText(btn.dataset.copy).then(done, select); } catch (e) { select(); }
+}));
+</script>
