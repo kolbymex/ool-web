@@ -1,21 +1,821 @@
-<!doctype html>
-<html lang="es">
+<!DOCTYPE html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
-<title>ÓOL</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071A1F">
+<title>ÓOL · A breathing ritual from Tulum</title>
+<meta name="description" content="Not another wellness app. A breathing ritual made by real people in Tulum, Mexico, to slow down and come back to earth.">
+<link rel="canonical" href="https://kolbymex.github.io/ool-web/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ÓOL">
-<meta property="og:locale" content="es_MX">
-<meta property="og:title" content="Colabora con ÓOL">
-<meta property="og:description" content="ÓOL busca voces y músicos para sus sesiones de respiración, desde Tulum.">
-<meta property="og:url" content="https://kolbymex.github.io/ool-web/colabora/">
-<meta property="og:image" content="https://kolbymex.github.io/ool-web/colabora/assets/anteprima.jpg?v=94fa9db9">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_MX">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:title" content="ÓOL · A breathing ritual from Tulum">
+<meta property="og:description" content="Not another wellness app. A breathing ritual made by real people in Tulum, Mexico, to slow down and come back to earth.">
+<meta property="og:url" content="https://kolbymex.github.io/ool-web/">
+<meta property="og:image" content="https://kolbymex.github.io/ool-web/assets/anteprima.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ÓOL. Buscamos voces y música. Cada respiración tiene un sonido. Puede ser el tuyo.">
+<meta property="og:image:alt" content="ÓOL. A woman breathes out at sunset over the sea in Tulum.">
 <meta name="twitter:card" content="summary_large_image">
-<script>location.replace("colabora/" + location.search + location.hash)</script>
-<meta http-equiv="refresh" content="0; url=colabora/">
-<link rel="canonical" href="colabora/">
-<link rel="icon" href="colabora/assets/icona.svg" type="image/svg+xml">
-<p><a href="colabora/">Colabora con ÓOL</a></p>
+<link rel="icon" href="assets/icona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icona-180.png">
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
+<style>
+@font-face{font-family:Fraunces;font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/fraunces-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/fraunces-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(assets/fonts/fraunces-italic-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(assets/fonts/fraunces-italic-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(assets/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+
+:root{--night:#061518;--deep:#0B2025;--teal:#0E2831;--cream:#FDEEC6;--mute:rgba(253,238,198,.7);--faint:rgba(253,238,198,.14);
+  --gold:#EFB84A;--sunA:#FDEDB2;--sunB:#F4BD38;--green:#33AD73;
+  --serif:Fraunces,Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1);--pad:clamp(20px,5vw,64px);--max:1220px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%;background:var(--night)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--night);color:var(--cream);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img,video,svg{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--serif);font-weight:350;margin:0;letter-spacing:-.02em;font-variation-settings:"opsz" 144,"SOFT" 60;text-wrap:balance}
+h1 em,h2 em{font-style:italic;font-weight:300;background:linear-gradient(180deg,var(--sunA),var(--sunB));-webkit-background-clip:text;background-clip:text;color:transparent}
+p{margin:0}
+.in{width:min(var(--max),100% - var(--pad)*2);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;z-index:300;background:var(--gold);color:var(--night);padding:10px 16px;border-radius:999px;font-weight:600;text-decoration:none}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.js .rv{opacity:0;transform:translateY(22px);filter:blur(6px);transition:opacity 1.2s var(--ease),transform 1.2s var(--ease),filter 1.2s var(--ease)}
+.js .rv.on{opacity:1;transform:none;filter:none}
+.js .d1{transition-delay:.1s}.js .d2{transition-delay:.2s}.js .d3{transition-delay:.3s}
+
+.prog{position:fixed;inset:0 0 auto;height:2px;z-index:150;pointer-events:none}
+.prog span{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--green),var(--gold))}
+
+.logo{display:inline-flex;align-items:center;gap:10px}
+.logo svg{width:32px;height:auto}
+.logo img{width:54px}
+.nav{position:fixed;inset:0 0 auto;z-index:100;transition:background .5s,backdrop-filter .5s}
+.nav .bar{width:min(var(--max),100% - var(--pad)*2);margin-inline:auto;display:flex;align-items:center;gap:28px;height:74px}
+.nav.s,.menu-open .nav,.in-fund .nav{background:rgba(6,21,24,.72);-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 1px 0 var(--faint)}
+.brand{display:block;text-decoration:none;flex:none}
+.links{display:flex;gap:28px;margin-left:auto}
+.links a,.mmenu a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--mute);transition:color .2s}
+.links a:hover{color:var(--cream)}
+.lang{display:flex;border:1px solid var(--faint);border-radius:999px;padding:3px;background:rgba(6,21,24,.35)}
+.lang button{all:unset;cursor:pointer;font:600 11.5px/1 var(--sans);letter-spacing:.08em;padding:7px 10px;border-radius:999px;color:var(--mute)}
+.lang button[aria-pressed=true]{background:var(--cream);color:var(--night)}
+.mbtn{all:unset;display:none;cursor:pointer;width:42px;height:42px;border-radius:50%;border:1px solid var(--faint);position:relative}
+.mbtn span{position:absolute;left:12px;right:12px;height:1.5px;background:var(--cream);transition:transform .3s var(--ease),top .3s}
+.mbtn span:first-child{top:16px}.mbtn span:last-child{top:24px}
+.mbtn[aria-expanded=true] span:first-child{top:20px;transform:rotate(45deg)}
+.mbtn[aria-expanded=true] span:last-child{top:20px;transform:rotate(-45deg)}
+.mmenu{width:min(var(--max),100% - var(--pad)*2);margin:0 auto 16px;display:grid}
+.mmenu a{padding:15px 2px;border-top:1px solid var(--faint);font-size:18px;color:var(--cream)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:linear-gradient(180deg,var(--sunA),var(--sunB));color:#1d1503;font:600 15px/1.2 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .3s var(--ease),box-shadow .3s;text-align:center;box-shadow:0 10px 30px -12px rgba(244,189,56,.55)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(244,189,56,.7)}
+.btn.ghost{background:rgba(253,238,198,.06);color:var(--cream);box-shadow:inset 0 0 0 1px rgba(253,238,198,.28);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.btn.ghost:hover{background:rgba(253,238,198,.12)}
+.btn.off{background:rgba(253,238,198,.08);color:var(--mute);box-shadow:inset 0 0 0 1px var(--faint);cursor:default}
+.btn.off:hover{transform:none}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.kick{font:600 12.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:22px}
+h2{font-size:clamp(36px,5vw,68px);line-height:1.04}
+.t{font-size:19px;color:var(--mute);margin-top:24px;max-width:32em}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;overflow:hidden;text-align:center;padding:110px 0 120px}
+.hero .bg{position:absolute;inset:0}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;transform:scale(1.06);will-change:transform}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 45%,rgba(6,21,24,.55),rgba(6,21,24,.2) 70%),linear-gradient(rgba(6,21,24,.5),rgba(6,21,24,.05) 30%,rgba(6,21,24,.25) 60%,var(--night))}
+.hero .in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+.halo{position:absolute;left:50%;top:14%;width:min(560px,90vw);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,rgba(244,189,56,.35),rgba(244,189,56,.08) 60%,transparent);animation:breathe 10s ease-in-out infinite;pointer-events:none}
+@keyframes breathe{0%,100%{transform:scale(.8);opacity:.5}40%,50%{transform:scale(1.08);opacity:1}}
+.biglogo{display:flex;flex-direction:column;align-items:center;gap:14px;margin-bottom:38px;position:relative}
+.biglogo svg{width:clamp(96px,11vw,140px);height:auto;filter:drop-shadow(0 10px 30px rgba(244,189,56,.35))}
+.biglogo img{width:clamp(110px,12vw,150px)}
+.hero h1{font-size:clamp(50px,8.4vw,128px);line-height:.95;letter-spacing:-.035em;text-shadow:0 2px 40px rgba(6,21,24,.5)}
+.hero h1 em{display:block}
+.lede{font-size:clamp(18px,1.6vw,21px);color:rgba(253,238,198,.88);max-width:34em;margin:30px auto 38px;text-shadow:0 1px 20px rgba(6,21,24,.6)}
+.hero .acts{justify-content:center}
+.free{margin-top:26px;font-size:14.5px;color:var(--mute)}
+.cue{position:absolute;left:50%;bottom:34px;translate:-50% 0;z-index:2;width:200px;height:14px;text-align:center;font:600 11px/1 var(--sans);letter-spacing:.44em;text-transform:uppercase;color:var(--mute)}
+.cue span{position:absolute;inset:0;opacity:0;animation:cue 10s ease-in-out infinite}
+.cue span+span{animation-delay:-5s}
+@keyframes cue{0%,6%{opacity:0}12%,40%{opacity:1}46%,100%{opacity:0}}
+
+/* meaning */
+.meaning{display:grid;align-items:center;text-align:center;padding:clamp(110px,15vh,170px) 0;background:radial-gradient(60% 50% at 50% 50%,rgba(51,173,115,.08),transparent)}
+.meaning p{font:300 clamp(28px,4vw,58px)/1.25 var(--serif);max-width:20em;margin:auto;letter-spacing:-.015em}
+.meaning b{font-weight:400;font-style:italic;color:var(--gold)}
+
+/* scrolly */
+.phone{position:relative;width:min(280px,64vw);border-radius:48px;padding:9px;background:linear-gradient(155deg,rgba(253,238,198,.32),rgba(253,238,198,.05) 30%,rgba(0,0,0,.3) 70%,rgba(253,238,198,.18));box-shadow:inset 0 0 0 1px rgba(253,238,198,.22),0 60px 100px -40px rgba(0,0,0,.9)}
+.scr{position:relative;border-radius:40px;overflow:hidden;aspect-ratio:480/1058;background:#000 center/cover no-repeat}
+.scr video{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .4s var(--ease)}
+.scr video.rdy{opacity:1}
+.isl{z-index:2;position:absolute;top:10px;left:50%;translate:-50% 0;width:30%;height:22px;border-radius:12px;background:#000}
+.scrolly{position:relative}
+.tint{position:absolute;inset:0;opacity:0;transition:opacity 1.4s var(--ease);pointer-events:none}
+.t1{background:radial-gradient(60% 50% at 70% 50%,rgba(14,64,70,.55),transparent 70%)}
+.t2{background:radial-gradient(60% 55% at 70% 55%,rgba(244,170,56,.28),rgba(120,60,20,.14) 50%,transparent 75%)}
+.t3{background:radial-gradient(60% 55% at 70% 50%,rgba(51,173,115,.26),transparent 72%)}
+.t4{background:radial-gradient(60% 55% at 70% 50%,rgba(244,189,56,.2),rgba(14,64,70,.3) 50%,transparent 75%)}
+.scrolly[data-scene="1"] .t1,.scrolly[data-scene="2"] .t2,.scrolly[data-scene="3"] .t3,.scrolly[data-scene="4"] .t4{opacity:1}
+.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);position:relative}
+.scene{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;opacity:.25;transition:opacity .8s var(--ease)}
+.scene.act{opacity:1}
+.mph{display:none}
+.stage{position:sticky;top:0;height:100vh;height:100svh;display:grid;place-items:center}
+.stage .glow{position:absolute;width:520px;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,rgba(244,189,56,.22),transparent);animation:breathe 10s ease-in-out infinite}
+.stage .phone{width:min(300px,26vw)}
+.sv{position:absolute;inset:0;opacity:0;background:center/cover no-repeat;transition:opacity 0s .9s}
+.sv.on{opacity:1;z-index:1;transition:opacity .9s var(--ease)}
+.dots{position:absolute;right:0;top:50%;translate:0 -50%;display:grid;gap:12px}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--faint);transition:background .4s,transform .4s}
+.scrolly[data-scene="1"] [data-d="1"],.scrolly[data-scene="2"] [data-d="2"],.scrolly[data-scene="3"] [data-d="3"],.scrolly[data-scene="4"] [data-d="4"]{background:var(--gold);transform:scale(1.5)}
+.steps{list-style:none;padding:0;margin:34px 0 0;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;align-items:baseline;font-size:17.5px;color:rgba(253,238,198,.88)}
+.steps li::before{content:counter(s);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 13px/1 var(--sans);color:var(--gold);box-shadow:inset 0 0 0 1px rgba(239,184,74,.5)}
+.steps b{font-weight:600;color:var(--cream)}
+.snd{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:16px}
+.snd li{display:flex;gap:16px;align-items:center;font:italic 300 22px/1.35 var(--serif)}
+.snd svg{width:42px;height:42px;flex:none;padding:10px;border-radius:50%;background:rgba(253,238,198,.06);box-shadow:inset 0 0 0 1px var(--faint);fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.gold{margin-top:30px;color:var(--gold);font-weight:600}
+
+.horizon{position:relative;height:clamp(300px,46vw,640px);overflow:hidden}
+.horizon img{width:100%;height:100%;object-fit:cover;object-position:20% 85%}
+.horizon::after{content:"";position:absolute;inset:0;background:linear-gradient(var(--night),transparent 12%,transparent 88%,var(--night))}
+
+/* night */
+.night{position:relative;padding:clamp(80px,10vw,140px) 0 clamp(110px,13vw,170px);overflow:hidden}
+.night{background:radial-gradient(55% 35% at 72% 28%,rgba(70,120,140,.16),transparent 70%),radial-gradient(45% 30% at 22% 62%,rgba(51,173,115,.08),transparent 70%),radial-gradient(120% 60% at 50% 45%,#08202a,var(--night) 75%)}
+.sky{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 82%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 82%,transparent)}
+.night .in{position:relative}
+.head{text-align:center;max-width:44em;margin:auto}
+.head p:last-child{font-size:19px;color:var(--mute);margin:24px auto 0;max-width:34em}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,4vw,56px);margin-top:clamp(60px,7vw,100px);align-items:start}
+.trio figure{margin:0;display:flex;flex-direction:column;align-items:center;text-align:center}
+.trio .phone{width:min(236px,64vw)}
+.trio .mid{margin-top:60px}
+.trio figcaption{margin-top:30px;max-width:18em}
+.trio h3{font-size:25px}
+.trio p{margin-top:10px;color:var(--mute);font-size:16px}
+.pull{margin:clamp(100px,12vw,160px) auto 0;max-width:46em;text-align:center}
+.pull p{font:italic 300 clamp(24px,2.8vw,38px)/1.4 var(--serif)}
+.pull cite{display:block;margin-top:24px;font:600 12px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:var(--gold)}
+
+/* story */
+.split{display:grid;grid-template-columns:1fr 1fr;align-items:start}
+.pic{position:sticky;top:0;height:100vh;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:45% 50%}
+.pic::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 86%,var(--night))}
+.split .tx{padding:clamp(120px,18vh,200px) var(--pad) clamp(120px,18vh,200px) clamp(30px,5vw,80px);max-width:640px;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.split .tx p{color:var(--mute);margin-top:20px;font-size:17.5px}
+.split .tx .big{font:300 23px/1.5 var(--serif);color:var(--cream);margin-top:28px}
+.voice{margin:0 auto;padding:clamp(80px,10vw,140px) 0;display:grid;grid-template-columns:auto 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.vwrap{position:relative;width:min(520px,42vw)}
+.vimg{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:999px 999px 36px 36px;box-shadow:0 60px 100px -50px rgba(0,0,0,.9)}
+.voice figcaption{font:italic 300 clamp(28px,3.4vw,48px)/1.25 var(--serif);max-width:12em}
+.stamp{position:absolute;right:-34px;top:40%;z-index:2;width:clamp(100px,11vw,150px);aspect-ratio:1;filter:drop-shadow(0 16px 24px rgba(0,0,0,.5));animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* promise */
+.promise{padding:clamp(100px,12vw,160px) 0 clamp(90px,10vw,130px)}
+.promise h2{text-align:center;max-width:14em;margin:0 auto}
+.pr{list-style:none;padding:0;margin:clamp(50px,6vw,80px) 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--faint);border-radius:28px;overflow:hidden}
+.pr li{background:var(--night);padding:clamp(26px,3vw,40px);display:flex;flex-direction:column;gap:10px;transition:background .4s}
+.pr li:hover{background:#0b1f23}
+.pr i{font:600 12px/1 var(--sans);letter-spacing:.2em;color:var(--gold);font-style:normal}
+.pr b{font:400 26px/1.2 var(--serif)}
+.pr span{color:var(--mute);font-size:15.5px}
+.marq{margin-top:clamp(70px,9vw,110px);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:clamp(28px,4vw,60px);width:max-content;animation:marq 50s linear infinite;padding:12px 0}
+.track img{width:clamp(110px,12vw,150px);aspect-ratio:1;filter:drop-shadow(0 14px 18px rgba(0,0,0,.4))}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* support */
+.support{padding:clamp(110px,13vw,180px) 0;text-align:center;background:radial-gradient(50% 40% at 50% 55%,rgba(244,189,56,.12),transparent)}
+.support h2{max-width:15em;margin:auto}
+.support .t{margin:24px auto 0;max-width:36em}
+.goal{margin:clamp(50px,6vw,80px) auto 0;max-width:760px;padding:clamp(28px,4vw,48px);border-radius:32px;background:rgba(253,238,198,.04);box-shadow:inset 0 0 0 1px var(--faint);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.goal .lab{font:600 12px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.goal .num{white-space:nowrap;font:300 clamp(46px,7vw,92px)/1 var(--serif);letter-spacing:-.04em;margin:18px 0 28px;background:linear-gradient(180deg,var(--sunA),var(--sunB));-webkit-background-clip:text;background-clip:text;color:transparent}
+.goal .bar{height:4px;border-radius:9px;background:var(--faint)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:28px}
+.facts div+div{box-shadow:-1px 0 0 var(--faint)}
+.facts b{display:block;font:400 30px/1.1 var(--serif)}
+.facts span{display:block;font-size:13.5px;color:var(--mute);margin-top:6px;line-height:1.4;padding:0 8px}
+.support .acts{justify-content:center;margin-top:40px}
+
+/* faq */
+.faqs{padding:0 0 clamp(100px,12vw,160px)}
+.narrow{max-width:860px}
+.faqs h2{text-align:center;margin-bottom:clamp(40px,5vw,60px)}
+.faq{display:grid;gap:10px}
+.faq details{border-radius:20px;background:rgba(253,238,198,.04);box-shadow:inset 0 0 0 1px var(--faint);transition:background .3s}
+.faq details[open]{background:rgba(253,238,198,.07)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 26px;cursor:pointer;font:400 20px/1.35 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:28px;height:28px;position:relative}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--gold);translate:-50% -50%}
+.faq summary i::after{rotate:90deg;transition:rotate .35s var(--ease)}
+.faq details[open] summary i::after{rotate:0deg}
+.faq p{padding:0 26px 24px;color:var(--mute)}
+
+/* contact */
+.contact{padding:clamp(100px,12vw,160px) 0;border-top:1px solid var(--faint)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.why{list-style:none;padding:0;margin:34px 0 0;display:grid;gap:18px}
+.why b{display:block;font:400 19px/1.4 var(--serif)}
+.why span{display:block;font-size:15px;color:var(--mute)}
+.why .lk{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:var(--gold);text-underline-offset:4px}
+.form{padding:clamp(26px,3.4vw,44px);border-radius:30px;background:rgba(253,238,198,.05);box-shadow:inset 0 0 0 1px var(--faint),0 40px 80px -50px rgba(0,0,0,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form label{display:grid;gap:8px}
+.form .wide,.form button,.form small{grid-column:1/-1}
+.form label>span{font:600 12px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.form input,.form select,.form textarea{font:400 16.5px/1.4 var(--sans);color:var(--cream);background:rgba(6,21,24,.5);border:1px solid var(--faint);border-radius:14px;padding:13px 15px;outline:none;width:100%;transition:border-color .2s}
+.form select{-webkit-appearance:none;appearance:none;background:rgba(6,21,24,.5) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23EFB84A' stroke-width='1.5'/%3E%3C/svg%3E") right 15px center/12px no-repeat;padding-right:38px}
+.form select option{background:var(--deep);color:var(--cream)}
+.form textarea{resize:vertical;min-height:130px}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--gold)}
+.form small{font-size:13.5px;color:var(--mute);line-height:1.5}
+.form .ml{font-weight:600;color:var(--gold)}
+
+/* close */
+.close{min-height:90svh;display:grid;align-items:center;text-align:center;padding:120px 0;background:radial-gradient(60% 50% at 50% 40%,rgba(244,189,56,.14),transparent)}
+.orb{position:relative;width:fit-content;margin:0 auto 50px}
+.orb svg{width:clamp(120px,14vw,180px);height:auto;position:relative}
+.orb .halo{top:35%;width:min(420px,80vw)}
+.close h2{font-size:clamp(40px,5.6vw,80px);max-width:14em;margin:auto}
+.close h2 em{display:block}
+.close p{margin-top:26px;color:var(--mute);font-size:19px}
+footer{border-top:1px solid var(--faint);padding:44px 0 54px;font-size:13.5px;color:var(--mute)}
+footer .in{display:grid;grid-template-columns:auto 1fr auto;gap:30px;align-items:center}
+
+/* fund */
+.fhero{padding:clamp(130px,16vh,180px) 0 clamp(50px,6vw,90px);background:radial-gradient(60% 60% at 80% 40%,rgba(244,189,56,.12),transparent 70%)}
+.fsplit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,6vw,90px);align-items:center}
+.fimg{border-radius:36px;overflow:hidden;aspect-ratio:1;max-width:560px;justify-self:end;width:100%;box-shadow:0 60px 100px -50px rgba(0,0,0,.9),inset 0 0 0 1px var(--faint)}
+.fimg img{width:100%;height:100%;object-fit:cover}
+.back{display:inline-block;margin-bottom:36px;font-size:14.5px;font-weight:600;text-decoration:none;color:var(--gold)}
+.back:hover{text-decoration:underline;text-underline-offset:4px}
+.fhero h1{font-size:clamp(46px,6vw,90px);line-height:1;letter-spacing:-.03em}
+.fhero .lede{margin:26px 0 0;text-align:left}
+.fbody{padding:clamp(60px,8vw,110px) 0 clamp(100px,12vw,160px)}
+.ftop{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,90px);align-items:center}
+.ftop .goal{margin:0;max-width:none;text-align:center}
+.ftop .goal .num{font-size:clamp(42px,4.6vw,64px)}
+.fbody h2{font-size:clamp(32px,3.8vw,52px)}
+.uses,.hw{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:18px}
+.uses b{display:block;font:400 20px/1.4 var(--serif)}
+.uses span{display:block;color:var(--mute);font-size:15.5px}
+.rh{margin-top:clamp(80px,10vw,130px)}
+.rw{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.rwd{border-radius:26px;padding:30px 24px;background:rgba(253,238,198,.04);box-shadow:inset 0 0 0 1px var(--faint);display:flex;flex-direction:column;transition:transform .4s var(--ease),background .4s}
+.rwd:hover{transform:translateY(-4px);background:rgba(253,238,198,.07)}
+.rwd .amt{font:300 44px/1 var(--serif);letter-spacing:-.03em}
+.rwd .amt small{font:600 12px/1 var(--sans);letter-spacing:.12em;margin-left:6px;color:var(--mute)}
+.rwd h3{font-size:25px;line-height:1.2;margin:22px 0 10px;color:var(--gold);letter-spacing:0;font-variation-settings:"opsz" 30,"SOFT" 60}
+.rwd p{font-size:15px;color:var(--mute)}
+.rwd .lim{margin-top:auto;padding-top:18px;font:600 11.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.rwd.star{background:linear-gradient(160deg,rgba(244,189,56,.2),rgba(244,189,56,.04));box-shadow:inset 0 0 0 1px rgba(244,189,56,.4)}
+.fine{margin-top:20px;font-size:14px;color:var(--mute)}
+.hw{counter-reset:h}
+.hw li{counter-increment:h;display:grid;grid-template-columns:46px 1fr;align-items:baseline}
+.hw li::before{content:counter(h);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 13px/1 var(--sans);color:var(--gold);box-shadow:inset 0 0 0 1px rgba(239,184,74,.5)}
+.fbody .acts{margin-top:44px}
+
+@media (max-width:1080px){.links{display:none}.mbtn{display:block}.lang{margin-left:auto}.rw{grid-template-columns:1fr 1fr}.pr{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){
+  .sgrid{grid-template-columns:1fr}
+  .stage{display:none}
+  .scene{min-height:0;opacity:1;padding:60px 0}
+  .mph{display:flex;justify-content:center;margin-bottom:44px}
+  .tint{display:none}
+  .scrolly{background:radial-gradient(70% 30% at 50% 20%,rgba(14,64,70,.45),transparent)}
+  .trio{grid-template-columns:1fr;gap:70px}
+  .trio .mid{margin-top:0}
+  .split{grid-template-columns:1fr}
+  .pic{position:relative;height:70vh}
+  .pic::after{background:linear-gradient(transparent 55%,var(--night))}
+  .split .tx{min-height:0;padding:20px var(--pad) 80px;max-width:none}
+  .voice{grid-template-columns:1fr;justify-items:center;text-align:center;gap:34px}
+  .vwrap{width:min(420px,86vw)}
+  .stamp{right:-10px}
+  .voice figcaption{margin:auto}
+  .fsplit{grid-template-columns:1fr}
+  .fimg{justify-self:center;max-width:520px}
+  .meaning{min-height:0;padding:100px 0 70px}
+  .scene{padding:40px 0 50px}
+  .scene:first-child{padding-top:10px}
+  .cgrid,.ftop{grid-template-columns:1fr}
+  footer .in{grid-template-columns:1fr;gap:18px}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .nav .bar{height:64px;gap:12px}
+  .logo svg{width:27px}.logo img{width:46px}
+  .lang button{padding:7px 8px}
+  .hero h1{font-size:clamp(46px,13.5vw,64px)}
+  .acts .btn{flex:1 1 100%}
+  .pr,.rw{grid-template-columns:1fr}
+  .form{grid-template-columns:1fr}
+  .facts b{font-size:24px}
+  .facts span{font-size:12.5px;padding:0 4px}
+  .faq summary{font-size:18px;padding:20px}
+  .faq p{padding:0 20px 22px}
+  .stamp{top:auto;bottom:18%;right:-6px;width:96px}
+  .hero{align-items:end;padding:0 0 96px}
+  .hero .bg{inset:0 0 auto;height:64svh}
+  .hero .bg img{object-position:58% 40%}
+  .hero::after{background:linear-gradient(rgba(6,21,24,.55),rgba(6,21,24,.05) 22%,rgba(6,21,24,.35) 44%,var(--night) 64svh)}
+  .hero .in{padding-top:30svh}
+  .halo{top:30svh}
+  .biglogo{margin-bottom:26px}
+  .meaning{padding:80px 0 50px}
+  .meaning p{font-size:28px}
+  .voice{padding:60px 0 90px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none;filter:none}.cue span:first-child{opacity:1}.scene{opacity:1}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-k="sk">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sg" gradientUnits="userSpaceOnUse" x1="0" y1="235" x2="0" y2="658"><stop offset="0" stop-color="#FDEDB2"/><stop offset="1" stop-color="#F4BD38"/></linearGradient><g id="sun"><path d="M204 658A423 423 0 0 1 1050 658Z" fill="url(#sg)"/><rect x="204" y="701" width="846" height="50" rx="25" fill="#F4BE39"/><rect x="282" y="794" width="690" height="50" rx="25" fill="#ADC860"/><rect x="376" y="887" width="502" height="50" rx="25" fill="#33AD73"/><rect x="486" y="980" width="282" height="50" rx="25" fill="#1F926A"/></g></defs></svg>
+<div class="prog" aria-hidden="true"><span id="prog"></span></div>
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="ÓOL"><span class="logo"><svg viewBox="204 235 846 795" aria-hidden="true"><use href="#sun"/></svg><img src="assets/ool-scritta.png" alt="" width="485" height="235"></span></a>
+    <div class="links"><a href="#how" data-k="n1">How it works</a><a href="#seals" data-k="n2">Seals and stars</a><a href="#story" data-k="n3">Our story</a><a href="#support" data-k="n4">Support ÓOL</a><a href="#contact" data-k="n5">Contact</a></div>
+    <div class="lang" role="group" aria-label="Language" data-kl="lg"><button type="button" data-l="en">EN</button><button type="button" data-l="es">ES</button><button type="button" data-l="it">IT</button></div>
+    <button class="mbtn" type="button" id="mbtn" aria-expanded="false" aria-controls="mmenu" aria-label="Menu" data-kl="mn"><span></span><span></span></button>
+  </div>
+  <div class="mmenu" id="mmenu" hidden><a href="#how" data-k="n1">How it works</a><a href="#seals" data-k="n2">Seals and stars</a><a href="#story" data-k="n3">Our story</a><a href="#support" data-k="n4">Support ÓOL</a><a href="#contact" data-k="n5">Contact</a></div>
+</nav>
+
+<main id="home">
+<header class="hero" id="top">
+  <div class="bg"><img id="herobg" src="assets/hero.webp" alt="" data-ka="a1" width="1536" height="1024" fetchpriority="high"></div>
+  <div class="in" id="main">
+    <div class="halo" aria-hidden="true"></div>
+    <div class="biglogo rv" role="img" aria-label="ÓOL"><svg viewBox="204 235 846 795" aria-hidden="true"><use href="#sun"/></svg><img src="assets/ool-scritta.png" alt="" width="485" height="235"></div>
+    <h1 class="rv d1" data-k="h1">x</h1>
+    <p class="lede rv d2" data-k="lede">x</p>
+    <div class="acts rv d3">
+      <a class="btn" href="#how" data-k="c1">See how it breathes</a>
+      <a class="btn ghost" href="#fund" data-k="c2">Coming soon to Kickstarter</a>
+    </div>
+    <p class="free rv d3" data-k="free">x</p>
+  </div>
+  <div class="cue" aria-hidden="true"><span data-k="bi">Inhale</span><span data-k="be">Exhale</span></div>
+</header>
+
+<section class="meaning">
+  <div class="in"><p class="rv" data-k="mean">x</p></div>
+</section>
+
+<section class="scrolly" id="how" data-scene="1">
+  <div class="tint t1" aria-hidden="true"></div><div class="tint t2" aria-hidden="true"></div><div class="tint t3" aria-hidden="true"></div><div class="tint t4" aria-hidden="true"></div>
+  <div class="in sgrid">
+    <div class="scenes">
+      <article class="scene" data-s="1">
+        <div class="mph"><div class="phone" aria-hidden="true"><div class="scr" style="background-image:url(assets/home.jpg)"><video data-v src="assets/home.mp4" poster="assets/home.jpg" muted loop playsinline preload="none"></video><span class="isl"></span></div></div></div>
+        <p class="kick" data-k="k1">How it works</p>
+        <h2 data-k="t1">x</h2>
+        <p class="t" data-k="p1">x</p>
+        <ol class="steps">
+          <li><span data-k="s1">x</span></li>
+          <li><span data-k="s2">x</span></li>
+          <li><span data-k="s3">x</span></li>
+        </ol>
+      </article>
+      <article class="scene" data-s="2">
+        <div class="mph"><div class="phone" aria-hidden="true"><div class="scr" style="background-image:url(assets/sun.jpg)"><video data-v src="assets/sun.mp4" poster="assets/sun.jpg" muted loop playsinline preload="none"></video><span class="isl"></span></div></div></div>
+        <p class="kick" data-k="k2">Follow the sun</p>
+        <h2 data-k="t2">x</h2>
+        <p class="t" data-k="p2">x</p>
+      </article>
+      <article class="scene" data-s="3">
+        <div class="mph"><div class="phone" aria-hidden="true"><div class="scr" style="background-image:url(assets/wave.jpg)"><video data-v src="assets/wave.mp4" poster="assets/wave.jpg" muted loop playsinline preload="none"></video><span class="isl"></span></div></div></div>
+        <p class="kick" data-k="k3">Real sounds</p>
+        <h2 data-k="t3">x</h2>
+        <p class="t" data-k="p3">x</p>
+        <ul class="snd"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8c3-2 5 2 8 0s5-2 8 0M3 13c3-2 5 2 8 0s5-2 8 0M3 18c3-2 5 2 8 0s5-2 8 0"/></svg><span data-k="w1">the wind moving through the trees,</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14a4 4 0 0 1 .5-8 5.5 5.5 0 0 1 10.4 1.6A3.3 3.3 0 0 1 17 14H7zM8 17l-1 2.5M12 17l-1 2.5M16 17l-1 2.5"/></svg><span data-k="w2">rain falling on wide green leaves,</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15zM5 19l9-9"/></svg><span data-k="w3">birds waking up before the sun.</span></li></ul>
+        <p class="gold" data-k="g3">x</p>
+      </article>
+      <article class="scene" data-s="4">
+        <div class="mph"><div class="phone" aria-hidden="true"><div class="scr" style="background-image:url(assets/jaguarcarta.jpg)"><video data-v src="assets/jaguarcarta.mp4" poster="assets/jaguarcarta.jpg" muted loop playsinline preload="none"></video><span class="isl"></span></div></div></div>
+        <p class="kick" data-k="kj">When you finish</p>
+        <h2 data-k="tj">x</h2>
+        <p class="t" data-k="pj">x</p>
+      </article>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="glow"></div>
+      <div class="phone"><div class="scr">
+        <div class="sv on" data-sv="1" style="background-image:url(assets/home.jpg)"><video src="assets/home.mp4" poster="assets/home.jpg" muted loop playsinline preload="none"></video></div>
+        <div class="sv" data-sv="2" style="background-image:url(assets/sun.jpg)"><video src="assets/sun.mp4" poster="assets/sun.jpg" muted loop playsinline preload="none"></video></div>
+        <div class="sv" data-sv="3" style="background-image:url(assets/wave.jpg)"><video src="assets/wave.mp4" poster="assets/wave.jpg" muted loop playsinline preload="none"></video></div>
+        <div class="sv" data-sv="4" style="background-image:url(assets/jaguarcarta.jpg)"><video src="assets/jaguarcarta.mp4" poster="assets/jaguarcarta.jpg" muted loop playsinline preload="none"></video></div>
+        <span class="isl"></span></div></div>
+      <div class="dots"><i data-d="1"></i><i data-d="2"></i><i data-d="3"></i><i data-d="4"></i></div>
+    </div>
+  </div>
+</section>
+
+<div class="horizon" aria-hidden="true"><img src="assets/cenote-ragazza.webp" alt="" width="1672" height="941" loading="lazy"></div>
+
+<section class="night" id="seals">
+  <canvas class="sky" id="sky" aria-hidden="true"></canvas>
+  <div class="in">
+    <div class="head">
+      <p class="kick rv" data-k="k4">Seals and stars</p>
+      <h2 class="rv d1" data-k="t4">x</h2>
+      <p class="rv d2" data-k="p4">x</p>
+    </div>
+    <div class="trio">
+      <figure class="rv"><div class="phone" aria-hidden="true"><div class="scr" style="background-image:url(assets/path.jpg)"><video data-v src="assets/path.mp4" poster="assets/path.jpg" muted loop playsinline preload="none"></video><span class="isl"></span></div></div><figcaption><h3 data-k="f1t">x</h3><p data-k="f1">x</p></figcaption></figure>
+      <figure class="rv d1 mid"><div class="phone" aria-hidden="true"><div class="scr" style="background-image:url(assets/kuk.jpg)"><video data-v src="assets/kuk.mp4" poster="assets/kuk.jpg" muted loop playsinline preload="none"></video><span class="isl"></span></div></div><figcaption><h3 data-k="f2t">x</h3><p data-k="f2">x</p></figcaption></figure>
+      <figure class="rv d2"><div class="phone" aria-hidden="true"><div class="scr" style="background-image:url(assets/sky.jpg)"><video data-v src="assets/sky.mp4" poster="assets/sky.jpg" muted loop playsinline preload="none"></video><span class="isl"></span></div></div><figcaption><h3 data-k="f3t">x</h3><p data-k="f3">x</p></figcaption></figure>
+    </div>
+    <blockquote class="pull rv"><p data-k="q">x</p><cite data-k="qc">x</cite></blockquote>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="split">
+    <div class="pic"><img src="assets/david-pareti.webp" alt="" data-ka="a4" width="1692" height="1800" loading="lazy"></div>
+    <div class="tx">
+      <p class="kick rv" data-k="k5">Why I made it</p>
+      <h2 class="rv d1" data-k="t5">x</h2>
+      <p class="big rv d2" data-k="p5a">x</p>
+      <p class="rv d2" data-k="p5b">x</p>
+      <p class="rv d3" data-k="p5c">x</p>
+    </div>
+  </div>
+  <figure class="voice in">
+    <div class="vwrap rv">
+      <img class="vimg" src="assets/voz.webp" alt="" data-ka="a2" width="1086" height="1448" loading="lazy">
+      <img class="stamp" data-seal="voice" src="assets/seal-voice-en.webp" alt="" width="300" height="300" loading="lazy">
+    </div>
+    <figcaption class="rv d1" data-k="cap1">x</figcaption>
+  </figure>
+</section>
+
+<section class="promise">
+  <div class="in">
+    <h2 class="rv" data-k="t6">x</h2>
+    <ul class="pr" data-list="pr"></ul>
+  </div>
+  <div class="marq" role="list"><div class="track" data-list="marq"></div></div>
+</section>
+
+<section class="support" id="support">
+  <div class="in">
+    <p class="kick rv" data-k="k7">Support ÓOL</p>
+    <h2 class="rv d1" data-k="t7">x</h2>
+    <p class="t rv d2" data-k="p7">x</p>
+    <div class="goal rv d2"><span class="lab" data-k="gl">Campaign goal</span><div class="num" data-k="gn">100,000 MXN</div><div class="bar" aria-hidden="true"><span></span></div><div class="facts"><div><b>30</b><span data-k="fa">days of campaign</span></div><div><b>200</b><span data-k="fb">MXN to start</span></div><div><b data-k="fcb">Soon</b><span data-k="fc">launch on Kickstarter</span></div></div></div>
+    <div class="acts rv d3"><a class="btn" href="#fund" data-k="sb1">Discover the campaign</a><a class="btn ghost" href="colabora/" data-k="sb2">Collaborate: musicians and voices</a></div>
+  </div>
+</section>
+
+<section class="faqs" id="faq">
+  <div class="in narrow">
+    <h2 class="rv" data-k="t8">Questions</h2>
+    <div class="faq rv d1" data-list="fq"></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="in cgrid">
+    <div>
+      <p class="kick rv" data-k="k10">Contact</p>
+      <h2 class="rv d1" data-k="t10">Write to us</h2>
+      <p class="t rv d2" data-k="p10">x</p>
+      <ul class="why rv d2" data-list="cw"></ul>
+    </div>
+    <div class="rv d1"><form id="cf" class="form" novalidate><label><span data-k="l1">Your name</span><input id="c-name" name="name" autocomplete="name"></label><label><span data-k="l2">Your email</span><input id="c-mail" name="email" type="email" autocomplete="email"></label><label class="wide"><span data-k="l3">What is it about?</span><select id="c-topic" name="topic" data-list="topic"></select></label><label class="wide"><span data-k="l4">Message</span><textarea id="c-msg" name="message" rows="5"></textarea></label><button class="btn" type="submit" data-k="l5">Send message</button><small><span data-k="l6">x</span> <a class="ml" href="mailto:ool.tulum@gmail.com">ool.tulum@gmail.com</a></small></form></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="in">
+    <div class="orb" aria-hidden="true"><span class="halo"></span><svg viewBox="204 235 846 795" aria-hidden="true"><use href="#sun"/></svg></div>
+    <h2 class="rv" data-k="t9">x</h2>
+    <p class="rv d1" data-k="p9">x</p>
+  </div>
+</section>
+</main>
+
+<main id="fund" hidden>
+<header class="fhero">
+  <div class="in fsplit">
+    <div class="ftx">
+      <a class="back" href="#top" data-k="bk">← Back to ÓOL</a>
+      <p class="kick" data-k="fk">The Kickstarter campaign</p>
+      <h1 data-k="fh">x</h1>
+      <p class="lede" data-k="fl">x</p>
+    </div>
+    <div class="fimg"><img src="assets/handpan.webp" alt="" data-ka="a5" width="1254" height="1254"></div>
+  </div>
+</header>
+<section class="fbody">
+  <div class="in">
+    <div class="ftop">
+      <div>
+        <h2 class="rv" data-k="ft2">Where your support goes</h2>
+        <ul class="uses rv d1" data-list="us"></ul>
+      </div>
+      <div class="goal rv d1"><span class="lab" data-k="gl">Campaign goal</span><div class="num" data-k="gn">100,000 MXN</div><div class="bar" aria-hidden="true"><span></span></div><div class="facts"><div><b>30</b><span data-k="fa">days of campaign</span></div><div><b>200</b><span data-k="fb">MXN to start</span></div><div><b data-k="fcb">Soon</b><span data-k="fc">launch on Kickstarter</span></div></div></div>
+    </div>
+    <h2 class="rh rv" data-k="rh">Rewards recorded in Tulum</h2>
+    <div class="rw rv" data-list="rw"></div>
+    <p class="fine" data-k="fine">x</p>
+    <h2 class="rh rv" data-k="hh">How backing works</h2>
+    <ol class="hw rv d1" data-list="hw"></ol>
+    <div class="acts"><span class="btn off" aria-disabled="true" data-k="kb">The Kickstarter link arrives at launch</span><a class="btn ghost" href="colabora/" data-k="sb2">Collaborate: musicians and voices</a></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="in">
+  <a class="brand" href="#top" aria-label="ÓOL"><span class="logo"><svg viewBox="204 235 846 795" aria-hidden="true"><use href="#sun"/></svg><img src="assets/ool-scritta.png" alt="" width="485" height="235"></span></a>
+  <p data-k="ft">x</p>
+  <span class="cr">© 2026 ÓOL</span>
+</div></footer>
+
+<script>
+{
+const T={
+en:{sb1:"Discover the campaign",sb2:"Collaborate: musicians and voices",bk:"← Back to ÓOL",fk:"The Kickstarter campaign",fh:"A breath for anyone who needs one",fl:"ÓOL was born as a gift: breathing will always be free, for everyone. The campaign helps us finish it, and each reward is a piece of Tulum recorded for you.",ft2:"Where your support goes",us:[["Finishing ÓOL","The last programming and testing, to bring it to the App Store and Google Play."],["The rewards","Recording the meditations and the sound healing session, here in Tulum."],["The platform","Kickstarter and payment fees."]],rh:"Rewards recorded in Tulum",hh:"How backing works",hw:["Choose a reward, or simply give what you want.","You're only charged if the campaign reaches its goal of 100,000 MXN.","After the campaign, a short survey asks for your language and the name for the credits or your star."],kb:"The Kickstarter link arrives at launch",n5:"Contact",k10:"Contact",t10:"Write to us",p10:"ÓOL is made by a small team in Tulum, and every message is read by a real person.",cw:[["Musicians and voices","Slow music, calm voices, sounds of the earth."],["Press and partners","Stories, interviews, collaborations."],["Retreats, studios and hotels","Bring ÓOL to the people who breathe with you."],["Everything else","A question, an idea, a thank-you."]],l1:"Your name",l2:"Your email",l3:"What is it about?",l4:"Message",l5:"Send message",l6:"The button opens your email app with the message ready to send. Or write to us directly:",n1:"How it works",n2:"Seals and stars",n3:"Our story",n4:"Support ÓOL",
+h1:"Out of breath? <em>Take a breath.</em>",lede:"Not another wellness app. A breathing ritual made by real people in Tulum, Mexico, to slow down and come back to earth.",c1:"See how it breathes",c2:"Coming soon to Kickstarter",free:"Breathing in ÓOL will always be free.",
+mean:"In Yucatec Maya, <b>óol</b> is often translated as heart, spirit or will: the quiet energy that every breath carries.",
+k1:"How it works",t1:"One quiet minute to come back to earth",p1:"We spend our days racing machines. ÓOL is the opposite: a few slow breaths, guided by light and by the sounds of the jungle.",
+s1:"Choose how you want to breathe: <b>Calm, Focus, Sleep or Stress.</b>",s2:"Tap <b>Breathe</b>.",s3:"Follow a <b>sphere, a wave or the sun</b>, and let a slow count carry you.",
+k2:"Follow the sun",t2:"Inhale as it rises. Exhale as it sets.",p2:"The sun climbs above the leaves while you breathe in, and sinks back into the jungle while you let go. You don't have to think about counting: just watch the light.",
+k3:"Real sounds",t3:"Breathe with Tulum.",p3:"Every sound of nature in ÓOL was recorded live, here in the Maya jungle:",w1:"the wind moving through the trees,",w2:"rain falling on wide green leaves,",w3:"birds waking up before the sun.",g3:"Close your eyes, and the jungle breathes with you.", kj:"When you finish",tj:"Every breath ends with a sign.",pj:"When the session ends, ÓOL tells you how many breaths you took and gives you a card, like this jaguar, with a few words to carry into your day. You can keep it to yourself, or share it.",
+k4:"Seals and stars",t4:"Every breath leaves a mark",p4:"Day after day, your practice becomes a journey through Maya stories and a sky that is only yours. It's part of the app we're finishing now.",
+f1t:"A path of Maya seals",f1:"Every day you breathe is a step on the path, and each step adds a seal with its own story.",f2t:"Every seal has a story",f2:"Each one opens a short tale from Maya tradition, like the descent of K'uk'ulkan below.",q:"“On the afternoon of the equinox people come from every road and sit in silence before the pyramid… K'uk'ulkan descends from the sky to visit the earth. And for a moment we all breathe together.”",qc:"Feathered Serpent, told by the priest at the top of the pyramid",f3t:"Your sky of stars",f3:"The days you breathe light up as stars in your own night sky.",
+k5:"Why I made it",t5:"Made by real people, here in Tulum",p5a:"I'm David, a citizen of the world. I was born in Italy and moved to Tulum, Mexico, very young, twenty years ago.",p5b:"I've watched this town change, and like many people I've lived through low days and sleepless nights. I made ÓOL for myself first: a way to slow down with my breath and feel my feet on the ground again.",p5c:"The art is inspired by Maya culture, the sounds were recorded in the jungle around us, and the guided meditations are spoken by a real voice. Now I want to share it with anyone who needs a calm moment.",cap1:"Recording the sounds of ÓOL, here in Tulum.",cap2:"A breath at your own pace.",
+t6:"Nothing between you and your breath",
+pr:[["No ads","A quiet minute should stay quiet."],["No account","You open it and breathe."],["Breathing, always free","Some extras may come later. A calm breath never costs anything."],["Sounds recorded in Tulum","Rain, wind and birdsong from the Maya jungle."],["A real human voice","The guided meditations are spoken by a real person."],["Maya-inspired art","Seals, animals and stories from this land."]],
+k7:"Support ÓOL",t7:"Help us finish ÓOL and share it with everyone",p7:"We're finishing the programming now. A Kickstarter campaign will help us complete ÓOL and bring it to the App Store first, then to Android, for anyone who needs a calm moment, including people who could never pay for one.",gl:"Campaign goal",fa:"days of campaign",fb:"MXN to start",fcb:"Soon",fc:"launch on Kickstarter",
+rw:[["200","Ts'ono'ot","A guided meditation in the cenote, as an audio file.",""],["500","Breathe, then listen","Ts'ono'ot, plus “Sound to rest in”, a sound healing session recorded live in a cenote, and your name in the credits.",""],["2,000","The five journeys","Five guided meditations, the sound healing session and your name in the credits.",""],["5,000","A star with your name","Everything above, plus a star with your name in ÓOL's sky.","Only 50"]],
+fine:"Rewards are digital audio files, delivered by March 2027. You're only charged if the campaign reaches its goal.",
+t8:"Questions",
+fq:[["Will ÓOL be free?","Yes, breathing in ÓOL will always be free. Some extra features may come later, and some of them could be paid, but a quiet minute will never cost anything."],["Will there be ads?","No. No ads, ever. A breathing app should be a quiet place."],["Do I need an account?","No account needed: you open it and breathe."],["When and where can I get it?","ÓOL comes first to the App Store, then to Android. We'll share a date once the first release is ready."],["Which languages?","English, Spanish and Italian."],["Is ÓOL a treatment for anxiety or insomnia?","No. ÓOL is not a medical device and doesn't replace professional care. It's a calm moment to come back to. If you're struggling, please talk to a doctor or someone you trust."],["Can I back from outside Mexico?","Yes, from anywhere. The goal is in Mexican pesos, and your bank converts the amount to your currency."]],
+t9:"Now take a slow breath. <em>You're already here.</em>",p9:"ÓOL is coming. Follow the sun, and come back to earth.",ft:"Made by real people in Tulum, Mexico. ÓOL is a relaxation tool, not a medical device, and it doesn't replace professional care.",
+a1:"A woman breathes out toward a sunset sky over the jungle in Tulum",a2:"A woman with headphones records sounds for ÓOL beside a window open on the jungle",a3:"A woman sits cross-legged and breathes in with her eyes closed"},
+es:{sb1:"Descubre la campaña",sb2:"Colabora: músicos y voces",bk:"← Volver a ÓOL",fk:"La campaña en Kickstarter",fh:"Un respiro para quien lo necesite",fl:"ÓOL nació como un regalo: respirar siempre será gratis, para todos. La campaña nos ayuda a terminarlo, y cada recompensa es un pedazo de Tulum grabado para ti.",ft2:"A dónde va tu apoyo",us:[["Terminar ÓOL","La última programación y las pruebas, para llevarlo a la App Store y Google Play."],["Las recompensas","Grabar las meditaciones y la sesión de sound healing, aquí en Tulum."],["La plataforma","Las comisiones de Kickstarter y de los pagos."]],rh:"Recompensas grabadas en Tulum",hh:"Cómo funciona el apoyo",hw:["Elige una recompensa, o simplemente da lo que quieras.","Solo se te cobra si la campaña alcanza su meta de 100,000 MXN.","Al terminar la campaña, una breve encuesta te pregunta el idioma y el nombre para los créditos o tu estrella."],kb:"El enlace a Kickstarter llega con el lanzamiento",n5:"Contacto",k10:"Contacto",t10:"Escríbenos",p10:"ÓOL lo hace un equipo pequeño en Tulum, y cada mensaje lo lee una persona real.",cw:[["Músicos y voces","Música lenta, voces tranquilas, sonidos de la tierra."],["Prensa y aliados","Historias, entrevistas, colaboraciones."],["Retiros, estudios y hoteles","Lleva ÓOL a las personas que respiran contigo."],["Todo lo demás","Una pregunta, una idea, un gracias."]],l1:"Tu nombre",l2:"Tu correo",l3:"¿Sobre qué es?",l4:"Mensaje",l5:"Enviar mensaje",l6:"El botón abre tu correo con el mensaje listo para enviar. O escríbenos directamente:",n1:"Cómo funciona",n2:"Sellos y estrellas",n3:"Nuestra historia",n4:"Apoya ÓOL",
+h1:"¿Sin aliento? <em>Toma un respiro.</em>",lede:"No es otra app de bienestar. Un ritual de respiración hecho por personas reales en Tulum, México, para bajar el ritmo y volver a la tierra.",c1:"Mira cómo respira",c2:"Muy pronto en Kickstarter",free:"Respirar con ÓOL siempre será gratis.",
+mean:"En maya yucateco, <b>óol</b> suele traducirse como corazón, espíritu o voluntad: la energía tranquila que lleva cada respiro.",
+k1:"Cómo funciona",t1:"Un minuto de calma para volver a la tierra",p1:"Pasamos los días corriendo detrás de las máquinas. ÓOL es lo contrario: unas respiraciones lentas, guiadas por la luz y por los sonidos de la selva.",
+s1:"Elige cómo quieres respirar: <b>Calma, Enfoque, Sueño o Estrés.</b>",s2:"Toca el círculo para empezar.",s3:"Sigue una <b>esfera, una ola o el sol</b>, y deja que una cuenta lenta te lleve.",
+k2:"Sigue el sol",t2:"Inhala cuando sube. Exhala cuando se pone.",p2:"El sol sube por encima de las hojas mientras inhalas, y vuelve a hundirse en la selva mientras sueltas. No tienes que pensar en contar: solo mira la luz.",
+k3:"Sonidos reales",t3:"Respira con Tulum.",p3:"Cada sonido de la naturaleza en ÓOL se grabó en vivo, aquí en la selva maya:",w1:"el viento que mueve los árboles,",w2:"la lluvia que cae sobre las hojas anchas,",w3:"los pájaros que despiertan antes que el sol.",g3:"Cierra los ojos, y la selva respira contigo.", kj:"Al terminar",tj:"Cada respiración termina con una señal.",pj:"Cuando termina la sesión, ÓOL te dice cuántas respiraciones hiciste y te regala una tarjeta, como este jaguar, con unas palabras para llevar contigo durante el día. Puedes guardarla para ti, o compartirla.",
+k4:"Sellos y estrellas",t4:"Cada respiro deja una huella",p4:"Día tras día, tu práctica se vuelve un viaje entre historias mayas y un cielo que es solo tuyo. Es parte de la app que estamos terminando.",
+f1t:"Un camino de sellos mayas",f1:"Cada día que respiras es un paso en el camino, y cada paso suma un sello con su propia historia.",f2t:"Cada sello tiene una historia",f2:"Cada uno abre un breve relato de la tradición maya, como el descenso de K'uk'ulkan que lees abajo.",q:"“En la tarde del equinoccio la gente llega por todos los caminos y se sienta en silencio frente a la pirámide… K'uk'ulkan baja del cielo para visitar la tierra. Y por un momento todos respiramos juntos.”",qc:"Serpiente emplumada, contada por el sacerdote en lo alto de la pirámide",f3t:"Tu cielo de estrellas",f3:"Los días que respiras se encienden como estrellas en tu propio cielo nocturno.",
+k5:"Por qué lo hice",t5:"Hecho por personas reales, aquí en Tulum",p5a:"Soy David, ciudadano del mundo. Nací en Italia y llegué a Tulum, México, muy joven, hace veinte años.",p5b:"He visto cambiar este pueblo y, como muchas personas, he vivido días bajos y noches sin dormir. Hice ÓOL primero para mí: una forma de bajar el ritmo con la respiración y volver a sentir los pies en la tierra.",p5c:"El arte está inspirado en la cultura maya, los sonidos se grabaron en la selva que nos rodea y las meditaciones guiadas las narra una voz real. Ahora quiero compartirlo con quien necesite un momento de calma.",cap1:"Grabando los sonidos de ÓOL, aquí en Tulum.",cap2:"Un respiro a tu propio ritmo.",
+t6:"Nada entre tú y tu respiración",
+pr:[["Sin anuncios","Un minuto de calma tiene que seguir en calma."],["Sin cuenta","La abres y respiras."],["La respiración, siempre gratis","Más adelante podrían llegar extras. Un respiro tranquilo nunca cuesta nada."],["Sonidos grabados en Tulum","Lluvia, viento y cantos de pájaros de la selva maya."],["Una voz humana real","Las meditaciones guiadas las narra una persona real."],["Arte de inspiración maya","Sellos, animales e historias de esta tierra."]],
+k7:"Apoya ÓOL",t7:"Ayúdanos a terminar ÓOL y compartirlo con todos",p7:"Estamos terminando la programación. Una campaña en Kickstarter nos ayudará a completar ÓOL y llevarlo primero a la App Store y después a Android, para quien necesite un momento de calma, también para quien nunca podría pagarlo.",gl:"Meta de la campaña",fa:"días de campaña",fb:"MXN para empezar",fcb:"Pronto",fc:"lanzamiento en Kickstarter",
+rw:[["200","Ts'ono'ot","Una meditación guiada en el cenote, en archivo de audio.",""],["500","Respira, luego escucha","Ts'ono'ot, más “Sound to rest in”, una sesión de sound healing grabada en vivo en un cenote, y tu nombre en los créditos.",""],["2,000","Los cinco viajes","Cinco meditaciones guiadas, la sesión de sound healing y tu nombre en los créditos.",""],["5,000","Una estrella con tu nombre","Todo lo anterior, más una estrella con tu nombre en el cielo de ÓOL.","Solo 50"]],
+fine:"Las recompensas son archivos de audio digitales, entregados antes de marzo de 2027. Solo se te cobra si la campaña alcanza su meta.",
+t8:"Preguntas",
+fq:[["¿ÓOL será gratis?","Sí, respirar con ÓOL siempre será gratis. Más adelante podrían llegar otras funciones, y algunas podrían ser de pago, pero un minuto de calma nunca costará nada."],["¿Habrá anuncios?","No. Nunca habrá anuncios. Una app para respirar tiene que ser un lugar tranquilo."],["¿Necesito una cuenta?","No necesitas cuenta: la abres y respiras."],["¿Cuándo y dónde podré tenerlo?","ÓOL llegará primero a la App Store y después a Android. Daremos una fecha cuando la primera versión esté lista."],["¿En qué idiomas?","Inglés, español e italiano."],["¿ÓOL es un tratamiento para la ansiedad o el insomnio?","No. ÓOL no es un dispositivo médico y no sustituye la atención profesional. Es un momento de calma al que volver. Si lo estás pasando mal, habla con un médico o con alguien de confianza."],["¿Puedo apoyar desde fuera de México?","Sí, desde cualquier lugar. La meta está en pesos mexicanos y tu banco convierte el monto a tu moneda."]],
+t9:"Ahora respira despacio. <em>Ya estás aquí.</em>",p9:"ÓOL está llegando. Sigue el sol, y vuelve a la tierra.",ft:"Hecho por personas reales en Tulum, México. ÓOL es una herramienta de relajación, no un dispositivo médico, y no sustituye la atención profesional.",
+a1:"Una mujer exhala hacia un cielo de atardecer sobre la selva de Tulum",a2:"Una mujer con audífonos graba sonidos para ÓOL junto a una ventana abierta a la selva",a3:"Una mujer sentada con las piernas cruzadas inhala con los ojos cerrados"},
+it:{sb1:"Scopri la campagna",sb2:"Collabora: musicisti e voci",bk:"← Torna a ÓOL",fk:"La campagna su Kickstarter",fh:"Un respiro per chiunque ne abbia bisogno",fl:"ÓOL è nato come un regalo: respirare sarà sempre gratis, per tutti. La campagna ci aiuta a finirlo, e ogni ricompensa è un pezzo di Tulum registrato per te.",ft2:"Dove va il tuo sostegno",us:[["Finire ÓOL","Le ultime fasi di programmazione e le prove, per portarlo sull'App Store e su Google Play."],["Le ricompense","Registrare le meditazioni e la sessione di sound healing, qui a Tulum."],["La piattaforma","Le commissioni di Kickstarter e dei pagamenti."]],rh:"Ricompense registrate a Tulum",hh:"Come funziona il sostegno",hw:["Scegli una ricompensa, o semplicemente dai quello che vuoi.","L'addebito avviene solo se la campagna raggiunge l'obiettivo di 100.000 MXN.","Alla fine della campagna, un breve questionario ti chiede la lingua e il nome per i crediti o per la tua stella."],kb:"Il link a Kickstarter arriva al lancio",n5:"Contatti",k10:"Contatti",t10:"Scrivici",p10:"ÓOL è fatto da un piccolo gruppo a Tulum, e ogni messaggio lo legge una persona vera.",cw:[["Musicisti e voci","Musica lenta, voci calme, suoni della terra."],["Stampa e partner","Storie, interviste, collaborazioni."],["Ritiri, studi e hotel","Porta ÓOL alle persone che respirano con te."],["Tutto il resto","Una domanda, un'idea, un grazie."]],l1:"Il tuo nome",l2:"La tua email",l3:"Di cosa si tratta?",l4:"Messaggio",l5:"Invia messaggio",l6:"Il pulsante apre la tua posta con il messaggio pronto da inviare. Oppure scrivici direttamente:",n1:"Come funziona",n2:"Sigilli e stelle",n3:"La nostra storia",n4:"Sostieni ÓOL",
+h1:"Senza fiato? <em>Prendi un respiro.</em>",lede:"Non l'ennesima app di benessere. Un rituale del respiro creato da persone vere a Tulum, in Messico, per rallentare e tornare con i piedi per terra.",c1:"Guarda come respira",c2:"Presto su Kickstarter",free:"Respirare con ÓOL sarà sempre gratis.",
+mean:"In maya yucateco, <b>óol</b> si traduce spesso come cuore, spirito o volontà: l'energia silenziosa che ogni respiro porta con sé.",
+k1:"Come funziona",t1:"Un minuto di calma per tornare con i piedi per terra",p1:"Passiamo le giornate a rincorrere le macchine. ÓOL è l'opposto: qualche respiro lento, guidato dalla luce e dai suoni della giungla.",
+s1:"Scegli come vuoi respirare: <b>Calma, Concentrazione, Sonno o Stress.</b>",s2:"Tocca il cerchio per iniziare.",s3:"Segui <b>una sfera, un'onda o il sole</b>, e lasciati portare da un conteggio lento.",
+k2:"Segui il sole",t2:"Inspira mentre sorge. Espira mentre tramonta.",p2:"Il sole sale sopra le foglie mentre inspiri, e torna a scendere nella giungla mentre lasci andare. Non devi pensare a contare: guarda solo la luce.",
+k3:"Suoni veri",t3:"Respira con Tulum.",p3:"Ogni suono della natura in ÓOL è stato registrato dal vivo, qui nella giungla maya:",w1:"il vento che muove gli alberi,",w2:"la pioggia che cade sulle grandi foglie verdi,",w3:"gli uccelli che si svegliano prima del sole.",g3:"Chiudi gli occhi, e la giungla respira con te.", kj:"Alla fine",tj:"Ogni respiro finisce con un segno.",pj:"Quando la sessione finisce, ÓOL ti dice quanti respiri hai fatto e ti regala una carta, come questo giaguaro, con qualche parola da portarti dietro nella giornata. Puoi tenerla per te, o condividerla.",
+k4:"Sigilli e stelle",t4:"Ogni respiro lascia un segno",p4:"Giorno dopo giorno, la tua pratica diventa un viaggio tra racconti maya e un cielo che è solo tuo. È una parte dell'app che stiamo finendo adesso.",
+f1t:"Un cammino di sigilli maya",f1:"Ogni giorno in cui respiri è un passo sul cammino, e ogni passo aggiunge un sigillo con la sua storia.",f2t:"Ogni sigillo ha una storia",f2:"Ognuno apre un breve racconto della tradizione maya, come la discesa di K'uk'ulkan qui sotto.",q:"“Nel pomeriggio dell'equinozio la gente arriva da ogni strada e si siede in silenzio davanti alla piramide… K'uk'ulkan scende dal cielo per visitare la terra. E per un momento respiriamo tutti insieme.”",qc:"Serpente piumato, raccontato dal sacerdote in cima alla piramide",f3t:"Il tuo cielo di stelle",f3:"I giorni in cui respiri si accendono come stelle nel tuo cielo notturno.",
+k5:"Perché l'ho fatto",t5:"Fatto da persone vere, qui a Tulum",p5a:"Sono David, cittadino del mondo. Sono nato in Italia e sono arrivato a Tulum, in Messico, molto giovane, vent'anni fa.",p5b:"Ho visto cambiare questo paese e, come tante persone, ho vissuto giorni difficili e notti senza sonno. Ho creato ÓOL prima di tutto per me: un modo per rallentare con il respiro e sentire di nuovo i piedi per terra.",p5c:"L'arte è ispirata alla cultura maya, i suoni sono stati registrati nella giungla intorno a noi e le meditazioni guidate hanno una voce vera. Ora voglio condividerlo con chiunque abbia bisogno di un momento di calma.",cap1:"Registriamo i suoni di ÓOL, qui a Tulum.",cap2:"Un respiro al tuo ritmo.",
+t6:"Niente tra te e il tuo respiro",
+pr:[["Niente pubblicità","Un minuto di calma deve restare calmo."],["Nessun account","La apri e respiri."],["Respirare, sempre gratis","Più avanti potrebbero arrivare degli extra. Un respiro tranquillo non costa mai nulla."],["Suoni registrati a Tulum","Pioggia, vento e canto degli uccelli della giungla maya."],["Una voce umana vera","Le meditazioni guidate sono narrate da una persona vera."],["Arte di ispirazione maya","Sigilli, animali e racconti di questa terra."]],
+k7:"Sostieni ÓOL",t7:"Aiutaci a finire ÓOL e a condividerlo con tutti",p7:"Stiamo finendo la programmazione. Una campagna su Kickstarter ci aiuterà a completare ÓOL e a portarlo prima sull'App Store e poi su Android, per chiunque abbia bisogno di un momento di calma, anche per chi non potrebbe mai pagarlo.",gl:"Obiettivo della campagna",fa:"giorni di campagna",fb:"MXN per iniziare",fcb:"Presto",fc:"il lancio su Kickstarter",
+rw:[["200","Ts'ono'ot","Una meditazione guidata nel cenote, come file audio.",""],["500","Respira, poi ascolta","Ts'ono'ot, più “Sound to rest in”, una sessione di sound healing registrata dal vivo in un cenote, e il tuo nome nei crediti.",""],["2,000","I cinque viaggi","Cinque meditazioni guidate, la sessione di sound healing e il tuo nome nei crediti.",""],["5,000","Una stella con il tuo nome","Tutto quello che c'è sopra, più una stella con il tuo nome nel cielo di ÓOL.","Solo 50"]],
+fine:"Le ricompense sono file audio digitali, consegnati entro marzo 2027. L'addebito avviene solo se la campagna raggiunge l'obiettivo.",
+t8:"Domande",
+fq:[["ÓOL sarà gratis?","Sì, respirare con ÓOL sarà sempre gratis. Più avanti potrebbero arrivare altre funzioni, e alcune potrebbero essere a pagamento, ma un minuto di calma non costerà mai nulla."],["Ci sarà pubblicità?","No. Mai pubblicità. Un'app per respirare deve essere un posto tranquillo."],["Serve un account?","No, nessun account: la apri e respiri."],["Quando e dove potrò averlo?","ÓOL arriverà prima sull'App Store e poi su Android. Daremo una data quando la prima versione sarà pronta."],["In quali lingue?","Inglese, spagnolo e italiano."],["ÓOL è una cura per l'ansia o l'insonnia?","No. ÓOL non è un dispositivo medico e non sostituisce le cure di un professionista. È un momento di calma a cui tornare. Se stai attraversando un periodo difficile, parlane con un medico o con una persona di fiducia."],["Posso sostenere ÓOL dall'estero?","Sì, da qualsiasi paese. L'obiettivo è in pesos messicani e la tua banca converte l'importo nella tua valuta."]],
+t9:"Ora respira lentamente. <em>Sei già qui.</em>",p9:"ÓOL sta arrivando. Segui il sole, e torna con i piedi per terra.",ft:"Fatto da persone vere a Tulum, in Messico. ÓOL è uno strumento di rilassamento, non un dispositivo medico, e non sostituisce le cure di un professionista.",
+a1:"Una donna espira verso un cielo al tramonto sopra la giungla di Tulum",a2:"Una donna con le cuffie registra suoni per ÓOL accanto a una finestra aperta sulla giungla",a3:"Una donna seduta a gambe incrociate inspira a occhi chiusi"}};
+Object.assign(T.en,{lg:"Language",mn:"Menu",gn:"100,000 MXN",sk:"Skip to content",bi:"Inhale",be:"Exhale",sl:"ÓOL seals",
+  a4:"David, who made ÓOL, smiles in a narrow stone passage covered in moss, his arms open to touch both walls",
+  a5:"Hands play a handpan in warm afternoon light"});
+Object.assign(T.es,{lg:"Idioma",mn:"Menú",gn:"100,000 MXN",sk:"Ir al contenido",bi:"Inhala",be:"Exhala",sl:"Sellos de ÓOL",
+  a4:"David, quien creó ÓOL, sonríe en un pasaje estrecho de piedra cubierto de musgo, con los brazos abiertos tocando las dos paredes",
+  a5:"Unas manos tocan un handpan con la luz cálida de la tarde"});
+Object.assign(T.it,{lg:"Lingua",mn:"Menu",gn:"100.000 MXN",sk:"Vai al contenuto",bi:"Inspira",be:"Espira",sl:"Sigilli di ÓOL",
+  a4:"David, che ha creato ÓOL, sorride in uno stretto passaggio di pietra coperto di muschio, con le braccia aperte a toccare le due pareti",
+  a5:"Due mani suonano un handpan nella luce calda del pomeriggio"});
+T.it.rw.forEach(r=>{r[0]=r[0].replace(",",".")});
+const SEALS={en:[["tulum","Made in Tulum"],["voice","100% Human Voice"],["nature","Recorded in Nature"],["maya","Inspired by Maya Culture"],["mexico","Born in Mexico"]],
+  es:[["tulum","Hecho en Tulum"],["voice","Voz 100% humana"],["nature","Grabado en la naturaleza"],["maya","Inspirado en la cultura maya"],["mexico","Nacido en México"]]};
+const TM={en:["ÓOL · A breathing ritual from Tulum","Main"],es:["ÓOL · Un ritual de respiración desde Tulum","Principal"],it:["ÓOL · Un rituale del respiro da Tulum","Principale"]};
+const CL="colabora/";
+const $=id=>document.getElementById(id);
+const lists=n=>document.querySelectorAll(`[data-list="${n}"]`);
+const fill=(n,f)=>lists(n).forEach(e=>{e.innerHTML=f(e)});
+
+const cf=$("cf");
+if(cf)cf.addEventListener("submit",e=>{e.preventDefault();
+  const v=id=>$(id).value.trim(),t=v("c-topic"),n=v("c-name"),m=v("c-mail");
+  const body=v("c-msg")+(n||m?"\n\n"+[n,m].filter(Boolean).join(" · "):"");
+  const u="mailto:ool.tulum@gmail.com?subject="+encodeURIComponent("ÓOL · "+t)+"&body="+encodeURIComponent(body);
+  const a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();});
+
+function render(l){
+  const t=T[l];document.documentElement.lang=l;
+  document.title=TM[l][0];const nv=$("nav");if(nv)nv.setAttribute("aria-label",TM[l][1]);
+  const md=document.querySelector('meta[name=description]');if(md)md.content=t.lede.replace(/<[^>]+>/g,"");
+  document.querySelectorAll("[data-k]").forEach(e=>{if(t[e.dataset.k]!=null)e.innerHTML=t[e.dataset.k]});
+  document.querySelectorAll("[data-ka]").forEach(e=>{if(t[e.dataset.ka]!=null)e.alt=t[e.dataset.ka]});
+  document.querySelectorAll("[data-kl]").forEach(e=>{if(t[e.dataset.kl]!=null)e.setAttribute("aria-label",t[e.dataset.kl])});
+  fill("pr",()=>t.pr.map(([b,s],i)=>`<li><i aria-hidden="true">${String(i+1).padStart(2,"0")}</i><b>${b}</b><span>${s}</span></li>`).join(""));
+  fill("rw",()=>t.rw.map(([a,h,p,lim],i)=>`<article class="rwd${i==3?" star":""}"><div class="amt">${a}<small>MXN</small></div><h3>${h}</h3><p>${p}</p>${lim?`<span class="lim">${lim}</span>`:""}</article>`).join(""));
+  fill("cw",()=>t.cw.map(([b,x],i)=>`<li><b>${b}</b><span>${x}</span>${i==0?`<a class="lk" href="${CL}">${t.sb2} →</a>`:""}</li>`).join(""));
+  lists("topic").forEach(ct=>{const sel=ct.selectedIndex;ct.innerHTML=t.cw.map(([b])=>`<option>${b}</option>`).join("");ct.selectedIndex=Math.max(0,sel)});
+  fill("us",()=>t.us.map(([b,x])=>`<li><b>${b}</b><span>${x}</span></li>`).join(""));
+  fill("hw",()=>t.hw.map(x=>`<li><span>${x}</span></li>`).join(""));
+  fill("fq",()=>t.fq.map(([q,a])=>`<details><summary><span>${q}</span><i aria-hidden="true"></i></summary><p>${a}</p></details>`).join(""));
+  const sl=l==="es"?"es":"en",S=SEALS[sl];
+  const img=(n,alt,d)=>`<img src="assets/seal-${n}-${sl}.webp" width="300" height="300" loading="lazy" ${d?'class="dup" alt="" aria-hidden="true"':`role="listitem" alt="${alt}"`}>`;
+  fill("marq",()=>S.map(([n,a])=>img(n,a,0)).join("")+S.map(([n,a])=>img(n,a,1)).join(""));
+  fill("seals",()=>S.map(([n,a])=>img(n,a,0)).join(""));
+  lists("marq").forEach(e=>e.parentElement.setAttribute("aria-label",t.sl));
+  lists("seals").forEach(e=>e.setAttribute("aria-label",t.sl));
+  document.querySelectorAll("[data-seal]").forEach(i=>{const s=S.find(x=>x[0]===i.dataset.seal);i.src=`assets/seal-${s[0]}-${sl}.webp`;i.alt=s[1]});
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+  try{localStorage.setItem("ool-lang",l)}catch(e){}
+  document.dispatchEvent(new CustomEvent("ool:lang",{detail:l}));
+}
+let lang="en";
+try{lang=localStorage.getItem("ool-lang")||"en"}catch(e){}
+if(["#es","#it","#en"].includes(location.hash))lang=location.hash.slice(1);
+if(!T[lang])lang="en";
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>render(b.dataset.l)));
+render(lang);
+
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const home=$("home"),fundV=$("fund");
+function route(){
+  const h=location.hash.slice(1),f=h==="fund";
+  home.hidden=f;fundV.hidden=!f;document.body.classList.toggle("in-fund",f);
+  if(f)scrollTo(0,0);else if(h&&!["en","es","it"].includes(h)){const el=document.getElementById(h);el&&el.scrollIntoView()}
+  document.dispatchEvent(new Event("ool:route"));
+}
+addEventListener("hashchange",route);
+const mb=$("mbtn"),mm=$("mmenu");
+function menu(o){mb.setAttribute("aria-expanded",o);mm.hidden=!o;document.body.classList.toggle("menu-open",o)}
+if(mb){mb.addEventListener("click",()=>menu(mm.hidden));
+  mm.addEventListener("click",e=>{if(e.target.closest("a"))menu(false)});
+  addEventListener("keydown",e=>{if(e.key==="Escape"&&!mm.hidden){menu(false);mb.focus()}});}
+
+const rvs=[...document.querySelectorAll(".rv")];
+if(still||!("IntersectionObserver" in window))rvs.forEach(e=>e.classList.add("on"));
+else{const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");ro.unobserve(e.target)}}),{rootMargin:"0px 0px -6% 0px",threshold:.06});
+  rvs.forEach(e=>ro.observe(e))}
+
+const nav=$("nav");
+const onScroll=()=>{if(nav)nav.classList.toggle("s",scrollY>24)};
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+const vids=[...document.querySelectorAll("video[data-v]")];
+document.querySelectorAll(".scr video").forEach(v=>{const r=()=>v.classList.add("rdy");v.addEventListener("playing",()=>{v.requestVideoFrameCallback?v.requestVideoFrameCallback(()=>requestAnimationFrame(r)):setTimeout(r,150)},{once:true})});
+if(still){vids.forEach(v=>{v.removeAttribute("autoplay");v.pause()})}
+else if("IntersectionObserver" in window){
+  const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.preload="auto";v.play().catch(()=>{})}else v.pause()}),{threshold:.15});
+  vids.forEach(v=>vio.observe(v));
+}
+route();
+
+/* scroll story: the phone stays still while the chapters pass */
+{
+  const sec=document.querySelector(".scrolly"),scenes=[...document.querySelectorAll(".scene")],svs=[...document.querySelectorAll(".sv")];
+  const wide=matchMedia("(min-width:861px)");
+  let cur=0;
+  function setScene(n){
+    if(n===cur)return;cur=n;sec.dataset.scene=n;
+    scenes.forEach(s=>s.classList.toggle("act",+s.dataset.s===n));
+    svs.forEach(w=>{const v=w.querySelector("video"),on=+w.dataset.sv===n;w.classList.toggle("on",on);
+      if(on&&wide.matches&&!still){v.preload="auto";v.play().catch(()=>{})}else v.pause()});
+  }
+  if("IntersectionObserver" in window){
+    const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setScene(+e.target.dataset.s)}),{rootMargin:"-45% 0px -45% 0px"});
+    scenes.forEach(s=>so.observe(s));
+    const stageObs=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)svs.forEach(w=>w.querySelector("video").pause());else{const v=svs[cur-1]&&svs[cur-1].querySelector("video");if(v&&wide.matches&&!still)v.play().catch(()=>{})}}),{threshold:0});
+    stageObs.observe(sec);
+  }
+  setScene(1);
+  const prog=$("prog"),hb=$("herobg");
+  let tk=false;
+  function frame(){tk=false;
+    const max=document.documentElement.scrollHeight-innerHeight;
+    prog.style.transform=`scaleX(${max>0?Math.min(1,scrollY/max):0})`;
+    if(!still&&hb&&scrollY<innerHeight*1.2){hb.style.transform=`scale(${1.06+scrollY/innerHeight*.08}) translateY(${scrollY*.12}px)`}
+  }
+  addEventListener("scroll",()=>{if(!tk){tk=true;requestAnimationFrame(frame)}},{passive:true});
+  addEventListener("resize",frame);document.addEventListener("ool:route",frame);frame();
+}
+
+/* a night sky drawn at the screen's own resolution: sharp stars at any size */
+{
+  const cv=$("sky");
+  if(cv&&cv.getContext){
+    const cx=cv.getContext("2d");let W=0,H=0,dpr=1,stars=[],shoot=null,nextShoot=0,run=false,last=0;
+    let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+    function build(){
+      W=cv.clientWidth;H=cv.clientHeight;dpr=Math.min(devicePixelRatio||1,3,Math.sqrt(12e6/Math.max(1,W*H)));
+      cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);seed=7;
+      const n=Math.round(W*H/1900);stars=[];
+      for(let i=0;i<n;i++){
+        const p=rnd(),big=p>.985;
+        const tint=rnd();
+        stars.push({x:rnd()*W,y:rnd()*H,
+          r:big?1.1+rnd()*.9:.35+Math.pow(rnd(),3)*1.05,
+          a:big?.95:.25+rnd()*.6,
+          tw:rnd()<.35?.6+rnd()*1.6:0,ph:rnd()*6.28,big,
+          c:tint<.62?"253,244,222":tint<.85?"214,230,255":"255,214,150"});
+      }
+      draw(performance.now());
+    }
+    function draw(t){
+      cx.setTransform(dpr,0,0,dpr,0,0);cx.clearRect(0,0,W,H);
+      const s=t/1000;
+      for(const st of stars){
+        const a=st.tw&&!still?st.a*(.55+.45*Math.sin(s*st.tw+st.ph)):st.a;
+        if(st.big){
+          const g=cx.createRadialGradient(st.x,st.y,0,st.x,st.y,st.r*7);
+          g.addColorStop(0,`rgba(${st.c},${a*.5})`);g.addColorStop(1,`rgba(${st.c},0)`);
+          cx.fillStyle=g;cx.fillRect(st.x-st.r*7,st.y-st.r*7,st.r*14,st.r*14);
+          cx.strokeStyle=`rgba(${st.c},${a*.35})`;cx.lineWidth=.6;cx.beginPath();
+          cx.moveTo(st.x-st.r*5,st.y);cx.lineTo(st.x+st.r*5,st.y);cx.moveTo(st.x,st.y-st.r*5);cx.lineTo(st.x,st.y+st.r*5);cx.stroke();
+        }
+        cx.fillStyle=`rgba(${st.c},${a})`;cx.beginPath();cx.arc(st.x,st.y,st.r,0,6.2832);cx.fill();
+      }
+      if(shoot){
+        const k=(t-shoot.t0)/1100;
+        if(k>=1)shoot=null;else{
+          const hx=shoot.x+shoot.dx*k,hy=shoot.y+shoot.dy*k,tl=.22;
+          const g=cx.createLinearGradient(hx-shoot.dx*tl,hy-shoot.dy*tl,hx,hy);
+          const al=Math.sin(Math.PI*k);
+          g.addColorStop(0,"rgba(253,238,198,0)");g.addColorStop(1,`rgba(253,238,198,${.9*al})`);
+          cx.strokeStyle=g;cx.lineWidth=1.4;cx.lineCap="round";cx.beginPath();
+          cx.moveTo(hx-shoot.dx*tl,hy-shoot.dy*tl);cx.lineTo(hx,hy);cx.stroke();
+          cx.fillStyle=`rgba(255,250,235,${al})`;cx.beginPath();cx.arc(hx,hy,1.3,0,6.2832);cx.fill();
+        }
+      }
+    }
+    /* a shooting star goes through open sky in view, at a gentle angle measured on the width, never across text or phones */
+    function spawn(t){
+      const r=cv.getBoundingClientRect(),vt=Math.max(0,-r.top)+30,vb=Math.min(H,innerHeight-r.top)-30;
+      if(vb-vt<120)return null;
+      const keep=[...document.querySelectorAll("#seals .head>*,#seals figure,#seals blockquote,#seals .pull")].map(e=>{const b=e.getBoundingClientRect();return[b.left-r.left-28,b.top-r.top-28,b.right-r.left+28,b.bottom-r.top+28]});
+      const L=Math.max(140,Math.min(380,W*.24));
+      for(let i=0;i<14;i++){
+        const an=(16+Math.random()*14)*Math.PI/180,dx=L*Math.cos(an)*(Math.random()<.5?-1:1),dy=L*Math.sin(an);
+        const x=dx>0?W*.04+Math.random()*(W*.92-dx):W*.96-Math.random()*(W*.92+dx),y=vt+Math.random()*Math.max(0,vb-vt-dy);
+        let ok=y+dy<=vb;
+        for(let j=-3;ok&&j<=10;j++){const px=x+dx*j/10,py=y+dy*j/10;for(const k of keep)if(px>k[0]&&px<k[2]&&py>k[1]&&py<k[3]){ok=false;break}}
+        if(ok)return{t0:t,x,y,dx,dy};
+      }
+      return null;
+    }
+    function loop(t){
+      if(!run)return;requestAnimationFrame(loop);
+      if(t-last<33)return;last=t;
+      if(!shoot&&t>nextShoot&&nextShoot){shoot=spawn(t);nextShoot=t+(shoot?9000+Math.random()*9000:2000)}
+      if(!nextShoot)nextShoot=t+3500;
+      draw(t);
+    }
+    build();
+    if("ResizeObserver" in window){let rt;new ResizeObserver(()=>{clearTimeout(rt);rt=setTimeout(build,120)}).observe(cv)}
+    if(!still&&"IntersectionObserver" in window){
+      new IntersectionObserver(es=>{const v=es[0].isIntersecting;if(v&&!run){run=true;requestAnimationFrame(loop)}else if(!v)run=false}).observe(cv);
+    }
+    document.addEventListener("ool:route",()=>{if(cv.clientWidth&&cv.clientWidth!==W)build()});
+  }
+}
+
+}
+</script>
+</body>
+</html>
