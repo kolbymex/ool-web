@@ -260,6 +260,7 @@ li{margin-bottom:4px}
    se il telefono è in italiano si apre l'italiano, a meno che la persona non abbia toccato EN (history.state). */
 function setLang(l){
   document.documentElement.lang = l;
+  document.title = { es: "Aviso de privacidad ÓOL", en: "ÓOL · Privacy notice", it: "ÓOL · Informativa sulla privacy" }[l];
   document.querySelectorAll("[data-lang-block]").forEach(a => { a.hidden = a.dataset.langBlock !== l; });
   document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === l));
 }

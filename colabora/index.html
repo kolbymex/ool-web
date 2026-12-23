@@ -269,7 +269,7 @@ alt:["Una donna con le cuffie parla al microfono","Mani che suonano un handpan n
     nDef:"<b>ÓOL</b>, en lengua maya, es lo que queda cuando la respiración vuelve al centro: el ánimo, el corazón, la energía.",
     tP:"¿Ni voz ni música? Estamos preparando la versión de prueba: prueba ÓOL antes de que salga.",tCta:"Quiero probarla",
     cLabel:"Súmate",cT:"¿Tu voz o tu música en ÓOL?",cP:"Llenar el formulario toma unos minutos. Escuchamos cada propuesta.",
-    w1t:"En todo el mundo",w1:"Tu nombre dentro de ÓOL, en tres idiomas, primero en iPhone y después en Android. Respirar con ÓOL siempre será gratis.",
+    w1t:"En todo el mundo",w1:"Tu nombre dentro de ÓOL, en tres idiomas, primero en iPhone y después en Android. La respiración guiada siempre será gratis.",
     w2t:"Dar a conocer Tulum",w2:"Un proyecto de aquí, que lleva lejos la voz de esta tierra.",
     w3t:"Algo que ayuda",w3:"Una forma sencilla de recuperar la calma y el sueño, para quien lo necesite.",
 alt:["Una mujer con audífonos habla frente al micrófono","Manos que tocan un handpan bajo una luz cálida"]},
@@ -282,7 +282,7 @@ alt:["Una mujer con audífonos habla frente al micrófono","Manos que tocan un h
     nDef:"<b>ÓOL</b>, in the Maya language, is what remains when the breath returns to center: the spirit, the heart, the energy.",
     tP:"Not a voice or a musician? We're preparing the test version: try ÓOL before it's out.",tCta:"I want to try it",
     cLabel:"Join us",cT:"Your voice or your music in ÓOL?",cP:"The form takes a few minutes. We listen to every submission.",
-    w1t:"Around the world",w1:"Your name inside ÓOL, in three languages, first on iPhone and then on Android. Breathing with ÓOL will always be free.",
+    w1t:"Around the world",w1:"Your name inside ÓOL, in three languages, first on iPhone and then on Android. Guided breathing will always be free.",
     w2t:"Sharing Tulum",w2:"A project from here, carrying the voice of this land far and wide.",
     w3t:"Something that helps",w3:"A simple way back to calm and to sleep, for anyone who needs it.",
 alt:["A woman with headphones speaking into a microphone","Hands playing a handpan in warm light"]}
@@ -297,6 +297,9 @@ let lang = pick0(new URLSearchParams(location.search).get("lang")) || pick0(navi
 function render(){
   const t = T[lang];
   document.documentElement.lang = lang;
+  document.title = { en: "Collaborate with ÓOL", es: "Colabora con ÓOL", it: "Collabora con ÓOL" }[lang];
+  /* i link al sito principale restano nella lingua di questa pagina */
+  document.querySelectorAll('a[href^="../"]').forEach(a => a.setAttribute("href", "../?lang=" + lang));
   document.querySelectorAll("[data-i18n]").forEach(el=>{ el.textContent = t[el.dataset.i18n]; });
   document.querySelectorAll("[data-i18n-html]").forEach(el=>{ el.innerHTML = t[el.dataset.i18nHtml]; });
   document.querySelectorAll("[data-i18n-label]").forEach(el=>{ el.setAttribute("aria-label", t[el.dataset.i18nLabel]); });
